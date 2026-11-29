@@ -96,6 +96,7 @@
 ### Customization
 
 - [7+ Taskbar Tweaker](http://rammichael.com/7-taskbar-tweaker) - Allows to customize and extend Windows taskbar functionality with various productivity enhancements. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Boardtone](https://boardtone.pages.dev/) - Plays a mechanical keyboard sound for every key you press, in any Windows app, and never records what you type. Free with one sound, Pro is a one-time purchase.
 - [Classic Start](https://github.com/passionate-coder/Classic-Start) - Use Start Menu and Explorer like it's 2000. [![Open-Source Software][oss icon]](https://github.com/passionate-coder/Classic-Start) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Clover](http://en.ejie.me/) - Add multi-tab functionality to Windows Explorer. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Cursor Selector](https://protagonistlabs.app/cursorselector/) - Previews all 17 cursor roles of a scheme and applies it in one click. [![Open-Source Software][oss icon]](https://github.com/limburatorul/cursor-selector) ![Freeware][freeware icon] ![Freeware][freeware icon light]
