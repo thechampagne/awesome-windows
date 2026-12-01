@@ -378,6 +378,10 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701) - Microsoft's official new terminal for Windows. [![Open-Source Software][oss icon]](https://github.com/microsoft/terminal) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Yaw](https://yaw.sh) - A cross-platform terminal with built-in file editor, SSH client, connection manager, and AI assistant.
 
+### Remote Desktop
+
+- [DeepLink Remote](https://deeplinkai.cloud) - Remote-control software for your own computers, including a remote terminal, with no VPN or port forwarding.
+
 ### Utilities
 
 - [A-Z of Windows Terminal Commands](http://ss64.com/nt/)
