@@ -333,6 +333,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Launchy](http://www.launchy.net/) - The Open Source Keystroke Launcher. [![Open-Source Software][oss icon]](https://github.com/OpenNingia/Launchy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Listary](http://www.listary.com/) - Keep files at your fingertips. An unique search utility.
 - [Luna](https://github.com/adrianmteo/Luna) - Automatic dark mode for Windows 10.
+- [Meeting Ringer](https://meetingringer.com/) - Persistent incoming-call calendar alarm for Google Meet, Zoom, and Teams with one-click join; free for personal use, 14-day trial for work domains.
 - [MeetWave](https://meetwave.io) - Records meetings without a joining bot and turns them into summaries with action items.
 - [MultiCommander](http://multicommander.com/) - File Manager for Professionals. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [NeatCopy](https://stonell1.github.io/neatcopy-website/) - Windows tray clipboard text processor with local cleanup rules and LLM prompts. [![Open-Source Software][oss icon]](https://github.com/StoneLL1/NeatCopy) ![Freeware][freeware icon] ![Freeware][freeware icon light]

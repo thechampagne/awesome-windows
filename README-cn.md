@@ -255,6 +255,7 @@
 - [Keypirinha](http://keypirinha.com/) - 一个提供给Windows键盘党的快速启动器。你可以把它当成 *Launchy* 的替代品和 *Alfred* 的表兄弟。![Freeware][Freeware Icon]
 - [Launchy](http://www.launchy.net/) - 开源快捷键启动器。 [![Open-Source Software][OSS Icon]](https://github.com/OpenNingia/Launchy) ![Freeware][Freeware Icon]
 - [Listary](http://www.listary.com/) - 让你的文件不离指尖。 独特的搜索实用程序。
+- [Meeting Ringer](https://meetingringer.com/) - 来电样式的桌面日历提醒工具，在 Google Meet、Zoom 和 Microsoft Teams 会议前持续响铃并提供一键入会；个人使用免费，企业域名提供 14 天试用。
 - [MultiCommander](http://multicommander.com/) - 为专业用户提供的文件管理器。 ![Freeware][Freeware Icon]
 - [Ninite](https://ninite.com/) - 最简单，最快速的更新或安装软件的方式。 ![Freeware][Freeware Icon]
 - [One Commander](http://onecommander.com/) - 多面板的文件管理器。 ![Freeware][Freeware Icon]
