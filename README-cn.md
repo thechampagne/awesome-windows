@@ -300,6 +300,7 @@
 - [Greenshot](https://github.com/greenshot/greenshot) - 屏幕快照拍摄和裁剪. [![Open-Source Software][OSS Icon]](https://github.com/greenshot/greenshot)
 - [HTTrack](https://www.httrack.com/page/2/en/index.html)- 离线浏览器实用程序，允许您从Internet下载网站到本地目录。 [![Open-Source Software][OSS Icon]](https://github.com/xroche/httrack/tree/master)
 - [HWMonitor](http://www.cpuid.com/softwares/hwmonitor.html) - 硬件监视器，能读取电压、温度和风扇速度。
+- [LanBridge（兰桥远控）](https://lanbridge.com.cn/) - 支持浏览器网页端 WebRTC 直连、大文件传输、重启后登录前连接与审批式 AI 排障的跨平台远程桌面，提供免费版与可选 VIP。
 - [LICEcap](http://www.cockos.com/licecap/) - 捕获屏幕动画并直接保存到.GIF。
 - [LightBulb](https://github.com/Tyrrrz/LightBulb) - 调节屏幕以减缓眼部疲劳。
 - [Link Shell Extension](http://schinagl.priv.at/nt/hardlinkshellext/hardlinkshellext.html) - 为资源管理器建立符号链接。
