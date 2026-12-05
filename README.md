@@ -463,6 +463,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 ### Proxy and VPN Tools
 
 - [Algo](https://github.com/trailofbits/algo) - Personal IPSEC VPN in the cloud.
+- [ProxyToggle](https://github.com/slicendicex/proxy-toggle) - Portable Windows tray utility for toggling the system proxy and checking proxy reachability. [![Open-Source Software][oss icon]](https://github.com/slicendicex/proxy-toggle) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### Video
 
