@@ -227,6 +227,7 @@
 - [Godot Engine](https://godotengine.org/) - Free and open source game engine. Easy to get started and flexible for intermediate users. [![Open-Source Software][oss icon]](https://github.com/godotengine/godot) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GOG](https://www.gog.com/) - DRM-free game store with a lot of old games but also has a rich collection of new games.
 - [Itch.io](https://itch.io/app/) - Install, update and play indie games. [![Open-Source Software][oss icon]](https://github.com/itchio/itch) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Living Planet AI Simulation](https://tpecka180.github.io/living-planet/en/) - Free civilization simulator for Windows where autonomous states powered by local language models manage economies, diplomacy, technology, and warfare. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LuaStudio](http://scormpool.com/luastudio) - Free game development tool/engine. Create games and other graphic focused apps on Windows using Lua/LuaJIT programming language. Export them to many platforms including iOS, Android and Mac.
 - [Origin](https://www.origin.com/en-in/store/) - Like Steam, but for EA.
 - [Steam](http://store.steampowered.com/) - Largest online video game retailer. Desktop app allows you to organise your library of games and play them at any time. But you already knew that.
