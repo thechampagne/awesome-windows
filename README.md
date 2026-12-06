@@ -503,6 +503,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Certificate Ripper](https://github.com/Hakky54/certificate-ripper) - A CLI tool to extract server certificates from a URL. [![Open-Source Software][oss icon]](https://github.com/Hakky54/certificate-ripper) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Cryptomator](https://cryptomator.org/) - Free client-side encryption for your cloud files. [![Open-Source Software][oss icon]](https://github.com/cryptomator/cryptomator) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Disable Data Logging](https://www.reddit.com/r/Windows10/comments/3f38ed/guide_how_to_disable_data_logging_in_w10) - Make Windows 10 more private and safe. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Donut Browser](https://donutbrowser.com/) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. [![Open-Source Software][oss icon]](https://github.com/donutbrowser/donutbrowser)
 - [ENCRYPTO](http://macpaw.com/encrypto) - Encrypt your files in an elegant way. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GlassWire](https://www.glasswire.com/) - Network security monitoring tool and analyzer that visualizes your network activity.
 - [IIS Crypto](https://www.nartac.com/Products/IISCrypto) - A utility for configuring encryption protocols, cyphers, hashing methods, and key exchanges for Windows components (eg TLS/AES/SHA for Remote Desktop)
