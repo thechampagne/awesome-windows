@@ -473,6 +473,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [K-Lite Codecs](http://www.codecguide.com/download_kl.htm) - Collection of DirectShow filters, VFW/ACM codecs, and tools.
 - [LiveFaceSwap AI](https://livefaceswap.ai/) - Real-time AI face swap app with web preview and a Windows client that outputs a virtual camera for compatible streaming, meeting, and video-call apps such as OBS.
 - [mpv](http://mpv.io/) - Media player. [![Open-Source Software][oss icon]](https://github.com/mpv-player/mpv)
+- [Oil Studio](https://studio.oiloil.org/en/auto-zoom-screen-recorder-windows/) - Native Windows 11 & macOS screen recorder with click auto-zoom, spring cursor, local offline Whisper transcript editing, and a built-in CLI. Free trial, one-time purchase.
 - [Olive Video Editor](https://www.olivevideoeditor.org/) - Open source cross-platform non-linear video editor. [![Open-Source Software][oss icon]](https://github.com/olive-editor/olive) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Open Broadcaster Software](https://obsproject.com/) - Free and open source software for video recording and live streaming. [![Open-Source Software][oss icon]](https://github.com/jp9000/OBS)
 - [PotPlayer](http://potplayer.daum.net/) - Multimedia player with a wide collection of codecs which also offers extensive configuration options for users.
