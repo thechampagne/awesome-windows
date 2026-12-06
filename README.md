@@ -415,6 +415,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [iScribby](https://iscribby.com/) - A neat little application that allows you to draw over anything on your screen (fullscreen apps included), while staying as unobtrusive as possible. ![Freeware][freeware icon light]
 - [LeanFPS](https://leanfps.com/) - Windows 10/11 game optimizer with ETW FPS measurement and individually reversible tweaks. [![Open-Source Software][oss icon]](https://github.com/Jamailar/leanfps)
 - [LICEcap](http://www.cockos.com/licecap/) - Animated screen captures and save them directly to .GIF
+- [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/) - Really powers off the laptop's internal display (backlight off) while the machine keeps running at full speed, so overnight builds and AI jobs are not interrupted; any key wakes it and the screen is never locked. [![Open-Source Software][oss icon]](https://github.com/Yang-YTY123/screen-off-keep-awake) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LightBulb](https://github.com/Tyrrrz/LightBulb) - Reduces eyestrain by adjusting gamma based on the current time
 - [Link Shell Extension](http://schinagl.priv.at/nt/hardlinkshellext/hardlinkshellext.html) - Create symlinks from Explorer.
 - [Lume](https://protagonistlabs.app/lume/) - Keyboard app launcher on Alt+Space. [![Open-Source Software][oss icon]](https://github.com/limburatorul/lume) ![Freeware][freeware icon] ![Freeware][freeware icon light]
