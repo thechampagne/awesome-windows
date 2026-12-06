@@ -426,6 +426,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [qBittorrent](https://qbittorrent.org/) - Free and reliable P2P Bittorrent client.
 - [Retroshare](https://retroshare.cc/) - A platform for secure communications and file sharing between friends. [![Open-Source Software][oss icon]](https://github.com/RetroShare/RetroShare)
 - [rimraf](https://www.npmjs.com/package/rimraf) - A deep deletion module for node. Help to delete files and folders with very long paths
+- [Rostislove Recorder](https://rostislove.app/) - Screen recorder that shows pressed keys and mouse clicks right in the video, with voice and webcam overlay. No watermark, no account. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Rufus](https://rufus.akeo.ie/) - Create bootable USB drives the easy way.
 - [SafeSweep](https://safesweep.sk1ff.chatgpt.site/) - Windows 10/11 disk cleanup utility that previews temporary files and caches before confirmed removal, with free Standard cleanup and optional paid tools.
 - [SDelete](https://technet.microsoft.com/en-us/sysinternals/sdelete.aspx) -  A command line utility that can securely delete a file, or clean the slack space.
