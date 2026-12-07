@@ -393,6 +393,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [CleanMyPC](http://macpaw.com/cleanmypc) - A clean computer in no time.
 - [CPU-Z](http://www.cpuid.com/softwares/cpu-z.html) - A free all-in-one CPU monitoring tool. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [DiskGeek](https://techygeekshome.info/diskgeek/) - Disk space analyzer with list and treemap views, exact and perceptual duplicate detection, batch rename, and snapshot comparison to see what grew between scans. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Domain OS Toolbox](https://6kane1.github.io/DomainOS/scheduler.html) - Free app that sets game thread priorities by thread name and keeps games off the CPU that serves the graphics driver; everything goes back when the game closes. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [DotaSense](https://dotasense.com/) - Windows companion for Dota 2 with free stack, rune, Roshan, and custom-event timer alerts.
 - [Driver Readiness Inspector](https://github.com/titanfyre/Driver-Readiness-Inspector) - Read-only Windows device and driver diagnostics with local HTML/JSON reports; no additional driver. [![Open-Source Software][oss icon]](https://github.com/titanfyre/Driver-Readiness-Inspector) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Econap](https://econap.de) - Prevent sleep mode while your system is busy. ![Freeware][freeware icon] ![Freeware][freeware icon light]
