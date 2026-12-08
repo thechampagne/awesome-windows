@@ -314,6 +314,7 @@
 - [ClickPulse](https://github.com/endNone/ClickPulse) - Offline keyboard and mouse activity tracker with daily trends, keyboard heatmaps, and a floating mini window. [![Open-Source Software][oss icon]](https://github.com/endNone/ClickPulse) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Cold Turkey](https://getcoldturkey.com) - The only blocker for distracting websites that actually works. (even doesn't let you uninstall it when blocking is active).
 - [CommandTrayHost](https://github.com/rexdf/CommandTrayHost) - A Command Line program monitor systray for Windows. [![Open-Source Software][oss icon]](https://github.com/rexdf/CommandTrayHost) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [CoPanda](https://www.copanda.app/) - Clipboard manager with a searchable local history, offline OCR for screenshots, paste transforms, no account and no telemetry. [![Open-Source Software][oss icon]](https://github.com/rgdevment/CopyPaste) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [CopyQ](https://hluk.github.io/CopyQ/) - Clipboard manager with advanced features. [![Open-Source Software][oss icon]](https://github.com/hluk/CopyQ) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager.
 - [Easy Window Switcher](https://neosmart.net/EasySwitch/) - Switch between application instances, fast.
