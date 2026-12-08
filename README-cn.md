@@ -255,6 +255,7 @@
 - [Keypirinha](http://keypirinha.com/) - 一个提供给Windows键盘党的快速启动器。你可以把它当成 *Launchy* 的替代品和 *Alfred* 的表兄弟。![Freeware][Freeware Icon]
 - [Launchy](http://www.launchy.net/) - 开源快捷键启动器。 [![Open-Source Software][OSS Icon]](https://github.com/OpenNingia/Launchy) ![Freeware][Freeware Icon]
 - [Listary](http://www.listary.com/) - 让你的文件不离指尖。 独特的搜索实用程序。
+- [LUCI](https://luci.memories.ai) - 面向普通 Windows 10/11 电脑（无需 Copilot+ NPU）的本地优先桌面屏幕记忆与无机器人会议纪要应用，原生支持 Foundry Local、Ollama 和 LM Studio，并向主流 AI Agent 开放记忆接口。
 - [MultiCommander](http://multicommander.com/) - 为专业用户提供的文件管理器。 ![Freeware][Freeware Icon]
 - [Ninite](https://ninite.com/) - 最简单，最快速的更新或安装软件的方式。 ![Freeware][Freeware Icon]
 - [One Commander](http://onecommander.com/) - 多面板的文件管理器。 ![Freeware][Freeware Icon]
