@@ -353,6 +353,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Wox](http://www.wox.one/) - An effective launcher for windows. [![Open-Source Software][oss icon]](https://github.com/Wox-launcher/Wox/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Vakh](https://github.com/arbharadwaj/Vakh) — Local speech-to-text that types into any Windows app. Offline, privacy-first, powered by Whisper AI. Free & Open Source.
 - [Yap](https://yapapp.cc/windows) - Voice dictation that types into any Windows app, with speech recognized on the device and a native Arm64 build. Subscription after a free trial.
+- [Yike Pomodoro](https://github.com/NingZhang-MMAI/yike-pomodoro) - An always-on-top Windows Pomodoro timer that collapses into a small desktop candle. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 
 ### Terminal
