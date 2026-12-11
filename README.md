@@ -173,6 +173,7 @@
 - [Tower](https://www.git-tower.com/windows) - Tower - the most powerful Git client for Mac and Windows.
 - [Vagrant](https://www.vagrantup.com/) - A tool for building and managing virtual machines. [![Open-Source Software][oss icon]](https://github.com/mitchellh/vagrant)
 - [Velocity](http://velocity.silverlakesoftware.com/) - Offline API Documentation Tool. (like [Dash](https://kapeli.com/dash) for macOS)
+- [Verre](https://github.com/EveningStudy/verre) - Lightweight (~14 MB) native Rust + WebView2 client for running 22 coding-agent CLIs (Claude Code, Codex, Gemini CLI, DeepSeek, OpenCode) in one window with zero prompt injection and Tailscale mobile approvals. [![Open-Source Software][oss icon]](https://github.com/EveningStudy/verre) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Visual Studio Code](https://code.visualstudio.com/) - Lightweight Source Code Editor. [![Open-Source Software][oss icon]](https://github.com/Microsoft/vscode) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Visual Studio](https://www.visualstudio.com/) - Ultimate Microsoft Developer Tool.
 - [Wamp](http://www.wampserver.com/en/) - Web development environment.
