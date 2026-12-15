@@ -177,6 +177,7 @@
 - [Visual Studio](https://www.visualstudio.com/) - Ultimate Microsoft Developer Tool.
 - [Wamp](http://www.wampserver.com/en/) - Web development environment.
 - [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) - Windows system tray app for monitoring Claude Code token usage in real time. [![Open-Source Software][oss icon]](https://github.com/jeongwookie/WhereMyTokens) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Windows Setup Doctor](https://github.com/uniqueopensource/windowssetupdoctor) - Read-only Windows diagnostics for Python, pip, Node.js, npm, and PATH configuration. [![Open-Source Software][oss icon]](https://github.com/uniqueopensource/windowssetupdoctor)
 - [WinSCP](https://winscp.net/) - Free open source SFTP, FTP, WebDAV and SCP client. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Wireshark](https://www.wireshark.org/) - A network protocol analyzer. [![Open-Source Software][oss icon]](https://www.wireshark.org/docs/wsdg_html_chunked/ChIntroDevelopment.html) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WMI Explorer](https://github.com/vinaypamnani/wmie2/) - Provides the ability to browse and view WMI namespaces/classes/instances/properties in a single pane of view. [![Open-Source Software][oss icon]](https://github.com/vinaypamnani/wmie2/)
