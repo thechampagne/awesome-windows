@@ -251,6 +251,7 @@
 
 - [Atom](https://atom.io/) - A hackable text editor for the 21st Century. [![Open-Source Software][oss icon]](https://github.com/atom/atom) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Brackets](http://brackets.io/) - A modern, open source text editor that understands web design. [![Open-Source Software][oss icon]](https://github.com/adobe/brackets) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [EazyReader](https://eazyreader.ai) - Free Markdown reader for Mac and PC that opens .md files in a calm reading view, with Reading Rooms to group plans, notes and specs. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GNU Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable, free/libre text editor — and more. [![Open-Source Software][oss icon]](https://savannah.gnu.org/projects/emacs/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GVim](http://www.vim.org/download.php#pc) - (G)Vim is a highly configurable text editor built to enable efficient text editing. [![Open-Source Software][oss icon]](https://github.com/vim/vim) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Light Table](http://lighttable.com/) - A customizable editor with instant feedback and showing data values flow through your code. [![Open-Source Software][oss icon]](https://github.com/LightTable/LightTable) ![Freeware][freeware icon] ![Freeware][freeware icon light]
