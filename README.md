@@ -265,6 +265,7 @@
 - [PinkDown](https://3xian.github.io/PinkDown/) - Fast native split-pane Markdown editor and reader for Windows, built in Rust. [![Open-Source Software][oss icon]](https://github.com/3xian/PinkDown) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [SpaceVim](https://spacevim.org) - A community-driven vim distribution [![Open-Source Software][oss icon]](https://github.com/onivim/oni) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Sublime Text 3](http://www.sublimetext.com/3) - The sophisticated text editor.
+- [Textida](https://textida.nks-hub.cz/en/) - Text editor for large files, with paged loading, Markdown reading and editing, and text and hex views. [![Open-Source Software][oss icon]](https://github.com/nks-hub/textida) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Visual Studio Code](https://code.visualstudio.com/) - Build and debug modern web and cloud applications. [![Open-Source Software][oss icon]](https://github.com/Microsoft/vscode) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### IDEs
