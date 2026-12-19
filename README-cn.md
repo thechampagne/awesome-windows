@@ -146,6 +146,7 @@
 - [塔](https://www.git-tower.com/windows)-塔-Mac和Windows上功能最强大的Git客户端。
 - [Vagrant](https://www.vagrantup.com/)-用于构建和管理虚拟机的工具。 [![Open-Source Software][OSS Icon]](https://github.com/mitchellh/vagrant)
 - [速度](http://velocity.silverlakesoftware.com/)-脱机API文档工具。 （例如适用于macOS的[Dash](https://kapeli.com/dash)）
+- [Verre](https://github.com/EveningStudy/verre)-约 14 MB 的原生 Rust + WebView2 编程智能体统一客户端，在同一窗口直连 Claude Code、Codex 等 22 种官方 CLI，零提示词注入并支持 Tailscale 手机远程审批。 [![Open-Source Software][OSS Icon]](https://github.com/EveningStudy/verre)![Freeware][Freeware Icon]
 - [Visual Studio代码](https://code.visualstudio.com/)-轻量级源代码编辑器。 [![Open-Source Software][OSS Icon]](https://github.com/Microsoft/vscode)![Freeware][Freeware Icon]
 - [Visual Studio](https://www.visualstudio.com/)-最终的Microsoft开发人员工具。
 - [Wamp](http://www.wampserver.com/en/)-Web开发环境。
