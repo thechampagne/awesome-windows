@@ -527,6 +527,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [VeraCrypt](https://www.veracrypt.fr/en/Home.html) - VeraCrypt is a free open source disk encryption software for Windows, Mac OSX and Linux. [![Open-Source Software][oss icon]](https://www.veracrypt.fr/code/VeraCrypt/)
 - [Viscosity](https://www.sparklabs.com/viscosity/) - Fully-featured OpenVPN client, ready for enterprise deployment. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Windows 10 Paranoid's Guide](http://www.zdnet.com/article/how-to-secure-windows-10-the-paranoids-guide/)
+- [Windows Quick Security Check](https://github.com/JakeddoT/windows-quick-security-check) - Read-only PowerShell script that checks Defender, firewall, BitLocker, update age, RDP/NLA and SMBv1 and reports PASS/WARN/FAIL. [![Open-Source Software][oss icon]](https://github.com/JakeddoT/windows-quick-security-check) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ## Miscellaneous
 
