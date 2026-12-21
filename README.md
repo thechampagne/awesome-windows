@@ -494,6 +494,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 ### Proxy and VPN Tools
 
 - [Algo](https://github.com/trailofbits/algo) - Personal IPSEC VPN in the cloud.
+- [V2pn](https://v2pn.angleford.co/) - VPN client built on v2rayN with the Xray, sing-box and mihomo cores, for a provider's subscription link or your own server. [![Open-Source Software][oss icon]](https://github.com/Piwqust/V2pn) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### Video
 
