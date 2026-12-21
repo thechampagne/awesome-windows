@@ -41,7 +41,6 @@
     - [IRC channels](#irc-channels)
     - [Reddit](#reddit)
 - [Contribute](#contribute)
-- [Backers](#backers)
 - [License](#license)
 
 <!-- vim-markdown-toc -->
