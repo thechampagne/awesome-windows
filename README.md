@@ -392,6 +392,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [mRemoteNG](https://mremoteng.org/) - The next generation of mRemote, open source, tabbed, multi-protocol, remote connections manager. [![Open-Source Software][oss icon]](https://mremoteng.org/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [MTPuTTY](http://ttyplus.com/multi-tabbed-putty/) - Multi-Tabbed PuTTY.
 - [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) - SSH and telnet client.
+- [Termexo](https://www.termexo.com/) - Terminal workbench for running Claude Code and Codex side by side and answering their prompts from a phone. [![Open-Source Software][oss icon]](https://github.com/gemron/Termexo) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Terminus](https://eugeny.github.io/terminus/) - modern, highly configurable terminal app based on web technologies. [![Open-Source Software][oss icon]](https://github.com/Eugeny/terminus) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Warp](https://www.warp.dev/) - Warp is a modern, Rust-based terminal with AI built in so you and your team can build great software, faster. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [treepp](https://github.com/Water-Run/treepp) - A modern Windows `tree` replacement with diff-level compatibility, modern features like `.gitignore` support, and significantly faster performance.
