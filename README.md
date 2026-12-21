@@ -335,6 +335,7 @@
 - [CopyQ](https://hluk.github.io/CopyQ/) - Clipboard manager with advanced features. [![Open-Source Software][oss icon]](https://github.com/hluk/CopyQ) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager.
 - [Easy Window Switcher](https://neosmart.net/EasySwitch/) - Switch between application instances, fast.
+- [EdgeWave](https://github.com/brokenstring777/EdgeWave) - Wallpaper-first edge launcher for Windows 11 with A–Z/pinyin wave selection and D3D11 liquid-glass refraction; pure Rust, ~1.9 MiB, fully offline. [![Open-Source Software][oss icon]](https://github.com/brokenstring777/EdgeWave) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Everything](http://www.voidtools.com/) - The fastest file/folder search tool by name.
 - [Executor.dk](http://executor.dk/) - A free multi purpose customizable and light-weight launcher. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [EyeRest](https://github.com/necdetsanli/EyeRest) - A lightweight Windows tray application that gently reminds you to follow the 20–20–20 rule:
