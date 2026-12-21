@@ -414,6 +414,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Aperture](https://stylebending.github.io/Aperture/) - Diagnostic tui for Windows power users. [![Open-Source Software][oss icon]](https://github.com/stylebending/Aperture) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Bandicam](https://www.bandicam.com) - Recording software allowing easy video recording of both desktop and 3D apps simultaneously.
 - [Barograph](https://github.com/Tsprnay/barograph) - Task Manager style CPU, memory, disk, network and GPU graphs right on the taskbar. [![Open-Source Software][oss icon]](https://github.com/Tsprnay/barograph) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [BatteryHub](https://bigtiger12688.github.io/BatteryHub/) - Tracks battery levels for Bluetooth and supported 2.4 GHz peripherals in the Windows system tray. [![Open-Source Software][oss icon]](https://github.com/BigTiger12688/BatteryHub) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [BCUninstaller](https://www.bcuninstaller.com/) - Bulk Crap Uninstaller - A free and open-source app uninstaller. Remove large amounts of unwanted applications quickly. [![Open-Source Software][oss icon]](https://github.com/Klocman/Bulk-Crap-Uninstaller) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Carnac](http://code52.org/carnac/) - The easiest way to record keystrokes during any screen recording.
 - [CleanMyPC](http://macpaw.com/cleanmypc) - A clean computer in no time.
