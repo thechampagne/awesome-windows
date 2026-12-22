@@ -206,6 +206,7 @@
 - [OpenOffice](https://www.openoffice.org/) - Software suite for word processing, spreadsheets, presentations, graphics, databases and more. [![Open-Source Software][oss icon]](http://openoffice.apache.org/source.html) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Sumatra PDF](http://www.sumatrapdfreader.org/free-pdf-reader.html) - PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ, CBR reader. [![Open-Source Software][oss icon]](https://github.com/sumatrapdfreader/sumatrapdf) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Tesseract](https://tesseract.dev) - Desktop app with an AI agent that makes Word documents, spreadsheets, presentations and PDFs from a plain request, and fills, signs and marks up PDFs. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [TTSNative](https://ttsnative.com/) - Free Windows 11 reader that reads PDFs and EPUBs aloud offline with sentence highlighting and audio export. [![Open-Source Software][oss icon]](https://github.com/carsonmcrae/ttsnative) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WPS Office](https://www.wps.com/office-free) - The perfect free office software ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### E-Book Utilities
