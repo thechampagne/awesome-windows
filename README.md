@@ -544,6 +544,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [IIS Crypto](https://www.nartac.com/Products/IISCrypto) - A utility for configuring encryption protocols, cyphers, hashing methods, and key exchanges for Windows components (eg TLS/AES/SHA for Remote Desktop)
 - [KeePass](http://www.keepass.info) - Free, open-source, easy-to-use password manager. [![Open-Source Software][oss icon]](https://sourceforge.net/projects/keepass/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Malwarebytes](https://www.malwarebytes.org/) - protects from dangerous threats that antivirus doesn't. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Net Labs](https://protagonistlabs.app/netlabs/?utm_source=awesome-windows&utm_medium=listing&utm_campaign=growth-2026-12) - Firewall and network monitor that shows every program's traffic live and asks before a new program connects. Free 14-day trial, then a one-time purchase.
 - [NetLimiter](https://www.netlimiter.com) - Internet traffic control and monitoring tool. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [SpyBot](https://www.safer-networking.org/) - Search and destroy malware, spyware and viruses. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [System Explorer](http://systemexplorer.net) - An enhanced task manager with support for monitoring and modifying system processes, start-up programs, system services, drivers, shell extensions, and more.
