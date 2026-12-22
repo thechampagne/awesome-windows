@@ -217,6 +217,7 @@
 ### Email
 
 - [Aster Mail](https://astermail.org) - End-to-end encrypted email client with post-quantum protection, PGP, aliases and custom domains. [![Open-Source Software][oss icon]](https://github.com/Aster-Privacy/Aster-Mail) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Mail Labs](https://protagonistlabs.app/maillabs/?utm_source=awesome-windows&utm_medium=listing&utm_campaign=growth-2026-12) - Email client with undo send, snooze, a screener for new senders, phishing warnings and OpenPGP. [![Open-Source Software][oss icon]](https://github.com/limburatorul/mail-labs) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Mailbird](https://www.mailbird.com/) - IMAP and POP3 email client, featuring customization, complete touch support and multiple language support.
 - [Mailspring](https://getmailspring.com/) - A fast and maintained fork of Nylas Mail, built on modern web technologies. [![Open-Source Software][oss icon]](https://github.com/Foundry376/Mailspring) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Nylas Mail](https://www.nylas.com/download/) - An extensible desktop mail app built on the modern web. [![Open-Source Software][oss icon]](https://github.com/nylas/N1) ![Freeware][freeware icon] ![Freeware][freeware icon light]
