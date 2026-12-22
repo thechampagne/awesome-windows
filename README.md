@@ -60,10 +60,12 @@
 - [Foobar2000](http://www.foobar2000.org/) - Free audio player for Windows, supports a wide range of audio formats and has a lot of cool features. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [K-Lite Codecs](http://www.codecguide.com/download_kl.htm) - Collection of DirectShow filters, VFW/ACM codecs, and tools. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Kodi](https://kodi.tv/) - Free and Open Source home theatre software. [![Open-Source Software][oss icon]](https://github.com/xbmc) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Loopea](https://useloopea.com/) - Free royalty-free sample browser with BPM and key preview and drag to any DAW. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Mixxx](http://mixxx.org/) - Free DJ software that gives you everything you need to perform live mixes, veritable alternative to Traktor. [![Open-Source Software][oss icon]](https://github.com/mixxxdj/mixxx) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Musicbee](http://getmusicbee.com/) - Like iTunes but better than iTunes.
 - [MusicBrainz Picard](https://picard.musicbrainz.org/) - Picard is a cross-platform music tagger that looks up and rewrite metadata tags. [![Open-Source Software][oss icon]](https://github.com/metabrainz/picard) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [MyMusik](https://mymusik.app/) - Plays and organizes a personal music collection offline, with audio format conversion and optional cloud sync.
+- [NKS AudioLink](https://nks-hub.cz/en/reference/repo-nks-audiolink) - Streams Windows audio to a Linux sound card over UDP on a trusted LAN. [![Open-Source Software][oss icon]](https://github.com/nks-hub/nks-audiolink) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Qtractor](http://qtractor.sourceforge.net/qtractor-index.html#Downloads) - An Audio/MIDI multi-track sequencer. [![Open-Source Software][oss icon]](http://qtractor.sourceforge.net/qtractor-downloads.html#Git) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Reaper](http://www.reaper.fm/download.php) - Lightweight application with deep feature set and \$60 for individual, non-profit, or small business use.
 - [Resonic](https://resonic.at/) - Fast and free audio player.
@@ -98,9 +100,13 @@
 - [7+ Taskbar Tweaker](http://rammichael.com/7-taskbar-tweaker) - Allows to customize and extend Windows taskbar functionality with various productivity enhancements. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Classic Start](https://github.com/passionate-coder/Classic-Start) - Use Start Menu and Explorer like it's 2000. [![Open-Source Software][oss icon]](https://github.com/passionate-coder/Classic-Start) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Clover](http://en.ejie.me/) - Add multi-tab functionality to Windows Explorer. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Cromaleta](https://sleepyyhctrr.github.io/cromaleta/) - Color-code folders, apply 70 curated designs, preview in Explorer and undo whole batches. [![Open-Source Software][oss icon]](https://github.com/sleepyyhctrr/cromaleta) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Cursor Selector](https://protagonistlabs.app/cursorselector/) - Previews all 17 cursor roles of a scheme and applies it in one click. [![Open-Source Software][oss icon]](https://github.com/limburatorul/cursor-selector) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [DesktopCat](https://desktopcat.com) - A hand-drawn cat that lives on your Windows desktop and reacts to your keystrokes and cursor. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Dogoyoko](https://dogoyoko.com/) - Little animated desktop pet dog that sits on the taskbar, types along as you work, and barks "Woof! Done!" when an AI coding agent finishes. Paid, one-time purchase.
 - [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) - Per application volume control from the system tray. [![Open-Source Software][oss icon]](https://github.com/File-New-Project/EarTrumpet) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [KimiCat](https://kimicat.lol/) - Free, Microsoft Store Certified typing cat desktop pet & OBS overlay with a 2.5D custom skin workshop and Password Privacy Guard. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [KimiFish](https://fish.kimicat.lol/) - Free 3D hand-drawn desktop aquarium where your doodles swim live as a floating tank or Windows desktop wallpaper. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Klakk](https://tryklakk.com/en/windows/?utm_source=awesome-windows&utm_medium=referral&utm_campaign=windows-discovery&utm_content=customization-en) - Plays keyboard sounds in Windows apps with 14 sound packs and a browser preview. Free 3-day trial, then a one-time purchase.
 - [Luma Desk](https://luma-desktop-widgets.gentlechar18.chatgpt.site/) - Local Windows desktop widgets with three themes, saved layouts and a visual layout editor. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Mechvibes X](https://github.com/FytikProdd/mechvibes-x) - Play mechanical keyboard sounds as you type with 3D Spatial Audio and pitch/volume randomization. [![Open-Source Software][oss icon]](https://github.com/FytikProdd/mechvibes-x) ![Freeware][freeware icon] ![Freeware][freeware icon light]
@@ -129,6 +135,7 @@
 - [ChatCrystal](https://zengliangyi.github.io/ChatCrystal/) - Local-first Windows desktop app that turns AI coding conversations into searchable knowledge notes. [![Open-Source Software][oss icon]](https://github.com/ZengLiangYi/ChatCrystal) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Claude Account Switcher](https://github.com/SnlperStripes/claude-account-switcher) - Tray app that switches the Claude desktop app between accounts without an email code, carries Claude Code chats and projects across, and shows the 5-hour and weekly usage of every account. [![Open-Source Software][oss icon]](https://github.com/SnlperStripes/claude-account-switcher) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Codex Quota Overlay](https://github.com/cpys/codex-quota-overlay) - Privacy-friendly overlay that shows Codex Desktop quota, reset time, and reset credits beside the conversation title. [![Open-Source Software][oss icon]](https://github.com/cpys/codex-quota-overlay) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Computer Use Mini](https://joenayer.github.io/computer-use-mini/) - Single-binary Rust MCP server for background Windows desktop, shell, filesystem, PTY, and signed-in Chrome automation with zero focus stealing. [![Open-Source Software][oss icon]](https://github.com/joenayer/computer-use-mini) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [covdbg](https://covdbg.com/) - Windows x64 C++ coverage from existing binaries and matching PDB symbols, with source-level reports and a local MCP server for coding agents.
 - [DB Browser for SQLite](http://sqlitebrowser.org/) - High quality, visual, open source tool to create, design, and edit database files compatible with SQLite [![Open-Source Software][oss icon]](http://sqlitebrowser.org/)
 * [DevDock](https://martingruner.com/projects/devdock) - Manage projects, commands, Docker, databases, and security checks in one Windows workspace.
@@ -154,6 +161,7 @@
 - [Meld](http://meldmerge.org/) - A visual diff and merge tool. [![Open-Source Software][oss icon]](https://gitlab.gnome.org/GNOME/meld/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [NSudo](https://github.com/M2Team/NSudo/) - A Powerful System Administration Tool. [![Open-Source Software][oss icon]](https://github.com/M2Team/NSudo/)
 - [Open Server](https://ospanel.io/) - Portable server platform and software environment (like MAMP, XAMPP, WAMP and very user friendly). ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [OpenTokenUsage](https://opentokenusage.app) - Tray app showing session and weekly usage limits, reset times, and pace for Claude Code, Codex, Cursor, GitHub Copilot, and other AI coding subscriptions. [![Open-Source Software][oss icon]](https://github.com/PowerUserZ/OpenTokenUsage) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Pixie](http://www.nattyware.com/pixie.php) - A simple color picker for developers.
 - [pngquant](https://pngquant.org/) - Apply lossy compression on PNG files with or wi
 - [PostgreSQL Database](http://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools) - A comprehensive list of tools.
@@ -177,6 +185,7 @@
 - [Visual Studio](https://www.visualstudio.com/) - Ultimate Microsoft Developer Tool.
 - [Wamp](http://www.wampserver.com/en/) - Web development environment.
 - [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) - Windows system tray app for monitoring Claude Code token usage in real time. [![Open-Source Software][oss icon]](https://github.com/jeongwookie/WhereMyTokens) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [WinBelt](https://github.com/LexianLix/WinBelt) - Native Rust runtime and AppContainer sandbox for AI coding agents on Windows, with Unix-style commands and an MCP server. [![Open-Source Software][oss icon]](https://github.com/LexianLix/WinBelt) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WinSCP](https://winscp.net/) - Free open source SFTP, FTP, WebDAV and SCP client. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Wireshark](https://www.wireshark.org/) - A network protocol analyzer. [![Open-Source Software][oss icon]](https://www.wireshark.org/docs/wsdg_html_chunked/ChIntroDevelopment.html) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WMI Explorer](https://github.com/vinaypamnani/wmie2/) - Provides the ability to browse and view WMI namespaces/classes/instances/properties in a single pane of view. [![Open-Source Software][oss icon]](https://github.com/vinaypamnani/wmie2/)
@@ -190,11 +199,13 @@
 - [FreeOffice](http://www.freeoffice.com/en/) - FreeOffice is a complete office suite with a word processor, a spreadsheet application and a presentation program – all compatible with their counterparts in Microsoft Office. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Instafill.ai](https://instafill.ai) - AI-powered PDF form filler. Auto-completes any PDF form by extracting fields and filling from saved profiles, uploaded files, or supplied data.
 - [LibreOffice](https://www.libreoffice.org/) - Open source office suite. [![Open-Source Software][oss icon]](https://www.libreoffice.org/about-us/source-code/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [MarkView](https://markview.io) - Free Markdown reader with Mermaid diagrams and LaTeX equations. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Microsoft Office](http://www.office.com) - Microsoft's own productivity suite.
 - [NitroPDF](https://www.gonitro.com/pdf-reader) - The best PDF Reader you'll ever get.
 - [OnlyOffice](https://www.onlyoffice.com/) - The most complete and feature-rich office and productivity suite. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [OpenOffice](https://www.openoffice.org/) - Software suite for word processing, spreadsheets, presentations, graphics, databases and more. [![Open-Source Software][oss icon]](http://openoffice.apache.org/source.html) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Sumatra PDF](http://www.sumatrapdfreader.org/free-pdf-reader.html) - PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ, CBR reader. [![Open-Source Software][oss icon]](https://github.com/sumatrapdfreader/sumatrapdf) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Tesseract](https://tesseract.dev) - Desktop app with an AI agent that makes Word documents, spreadsheets, presentations and PDFs from a plain request, and fills, signs and marks up PDFs. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [TTSNative](https://ttsnative.com/) - Free Windows 11 reader that reads PDFs and EPUBs aloud offline with sentence highlighting and audio export. [![Open-Source Software][oss icon]](https://github.com/carsonmcrae/ttsnative) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WPS Office](https://www.wps.com/office-free) - The perfect free office software ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
@@ -219,6 +230,7 @@
 - [InvoiceFlowAI](https://www.orz.md/invoice-downloader/) - Collects emailed PDF, OFD and XML invoices, extracts details for review and exports an Excel summary. [![Open-Source Software][oss icon]](https://github.com/EthanYoQ/Invoice-Downloader) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Posnic](https://www.posnic.com/) - Offline-first open-source POS and billing software for retail shops and restaurants. [![Open-Source Software][oss icon]](https://github.com/Posnic/POS) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [TabChart](https://tabchart.com) - Free native crypto charting app with multi-chart layout and real-time WebSocket data from multiple exchanges. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [UkVatMtdSheet](https://ukvat.hanzilla.co) - Zero-dependency cross-platform CLI and browser tool for UK HMRC MTD 9-Box VAT, CIS Domestic Reverse Charge, PVA, 16.5% FRS, and VRN Mod-97 checks. [![Open-Source Software][oss icon]](https://github.com/hanzili/uk-hmrc-mtd-vat-drc-frs-cli) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### Games
 
@@ -241,10 +253,12 @@
 - [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free interface design app that opens and saves .fig files, with a built-in MCP server so AI coding agents can edit the open file. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Gimp](http://www.gimp.org/) - Open source image editor. [![Open-Source Software][oss icon]](http://www.gimp.org/source/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Inkscape](https://inkscape.org/en/) - Inkscape is a professional vector graphics editor for Windows, Mac OS X and Linux. [![Open-Source Software][oss icon]](https://gitlab.com/inkscape/inkscape) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Kite](https://kite.new/download) - Design app your AI agents and your team share; Claude, Cursor or Codex draw editable layers through its MCP server.
 - [Krita](https://krita.org/) - Krita is a professional FREE and open source painting program. [![Open-Source Software][oss icon]](https://krita.org/en/download/krita-desktop/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Lightable](https://hidaydream.cloud/lightable/en/) - Lightweight Windows photo viewer and culling tool with side-by-side comparison, star ratings, and XMP labels. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [MapTiler](https://www.maptiler.com/) - MapTiler generates zoomable raster maps from images in user-defined coordinate system. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Paint.net](http://www.getpaint.net/index.html) - how can you live without paint.net? ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [PhotoCraft](https://github.com/storytold/photocraft) - Free and open source photo editor for Windows written in pure Rust. [![Open-Source Software][oss icon]](https://github.com/storytold/photocraft) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Thumbico](https://www.aurelitec.com/thumbico/) - Shows the thumbnail or icon of any file, folder, or drive at the size you choose, exactly as Explorer draws it, and saves it as PNG, ICO, and more. [![Open-Source Software][oss icon]](https://github.com/aurelitec/thumbico) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 - [Screen Studio Kit](https://martingruner.com/projects/screenshot-studio) - Create, localize, validate, and export store screenshots from reusable projects on Windows.
@@ -252,6 +266,7 @@
 
 - [Atom](https://atom.io/) - A hackable text editor for the 21st Century. [![Open-Source Software][oss icon]](https://github.com/atom/atom) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Brackets](http://brackets.io/) - A modern, open source text editor that understands web design. [![Open-Source Software][oss icon]](https://github.com/adobe/brackets) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [EazyReader](https://eazyreader.ai) - Free Markdown reader for Mac and PC that opens .md files in a calm reading view, with Reading Rooms to group plans, notes and specs. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GNU Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable, free/libre text editor — and more. [![Open-Source Software][oss icon]](https://savannah.gnu.org/projects/emacs/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GVim](http://www.vim.org/download.php#pc) - (G)Vim is a highly configurable text editor built to enable efficient text editing. [![Open-Source Software][oss icon]](https://github.com/vim/vim) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Light Table](http://lighttable.com/) - A customizable editor with instant feedback and showing data values flow through your code. [![Open-Source Software][oss icon]](https://github.com/LightTable/LightTable) ![Freeware][freeware icon] ![Freeware][freeware icon light]
@@ -259,10 +274,12 @@
 - [Neovim](https://neovim.io/) - literally the future of vim [![Open-Source Software][oss icon]](https://github.com/neovim/neovim) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Notepad++](https://notepad-plus-plus.org/) - A source code editor which supports several programming languages. [![Open-Source Software][oss icon]](https://github.com/notepad-plus-plus/notepad-plus-plus) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Notepad2](http://www.flos-freeware.ch/notepad2.html) - Tiny and fast Notepad replacement with many useful features. ![Open-Source Software][oss icon] ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [NoteZero](https://github.com/joenayer/notezero) - Sub-1 MiB native Rust Notepad replacement and 19-format Markdown/code reader with secret masking. [![Open-Source Software][oss icon]](https://github.com/joenayer/notezero) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Oni](http://onivim.io/) - Modern Modal Editing - powered by Neovim [![Open-Source Software][oss icon]](https://github.com/onivim/oni) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [PinkDown](https://3xian.github.io/PinkDown/) - Fast native split-pane Markdown editor and reader for Windows, built in Rust. [![Open-Source Software][oss icon]](https://github.com/3xian/PinkDown) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [SpaceVim](https://spacevim.org) - A community-driven vim distribution [![Open-Source Software][oss icon]](https://github.com/onivim/oni) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Sublime Text 3](http://www.sublimetext.com/3) - The sophisticated text editor.
+- [Textida](https://textida.nks-hub.cz/en/) - Text editor for large files, with paged loading, Markdown reading and editing, and text and hex views. [![Open-Source Software][oss icon]](https://github.com/nks-hub/textida) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Visual Studio Code](https://code.visualstudio.com/) - Build and debug modern web and cloud applications. [![Open-Source Software][oss icon]](https://github.com/Microsoft/vscode) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### IDEs
@@ -315,6 +332,7 @@
 - [ClickPulse](https://github.com/endNone/ClickPulse) - Offline keyboard and mouse activity tracker with daily trends, keyboard heatmaps, and a floating mini window. [![Open-Source Software][oss icon]](https://github.com/endNone/ClickPulse) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Cold Turkey](https://getcoldturkey.com) - The only blocker for distracting websites that actually works. (even doesn't let you uninstall it when blocking is active).
 - [CommandTrayHost](https://github.com/rexdf/CommandTrayHost) - A Command Line program monitor systray for Windows. [![Open-Source Software][oss icon]](https://github.com/rexdf/CommandTrayHost) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [CoPanda](https://www.copanda.app/) - Clipboard manager with a searchable local history, offline OCR for screenshots, paste transforms, no account and no telemetry. [![Open-Source Software][oss icon]](https://github.com/rgdevment/CopyPaste) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [CopyQ](https://hluk.github.io/CopyQ/) - Clipboard manager with advanced features. [![Open-Source Software][oss icon]](https://github.com/hluk/CopyQ) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager.
 - [Easy Window Switcher](https://neosmart.net/EasySwitch/) - Switch between application instances, fast.
@@ -326,6 +344,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [File Juggler](https://www.filejuggler.com/) - Organize files automatically. Monitor folders and execute actions like rename, delete, unzip and more. Finds dates in PDFs and much more.
 - [Files](https://files.community/) - A modern file manager that helps users organize their files and folders. [![Open-Source Software][oss icon]](https://github.com/files-community/Files) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Focusd](https://focusd.0xarchit.is-a.dev) - A local, privacy-first CLI screen time monitor. [![Open-Source Software][oss icon]](https://github.com/0xarchit/Focusd) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Gelato](https://usegelato.github.io/) - A standalone Windows package manager compatible with Scoop buckets and commands. [![Open-Source Software][oss icon]](https://github.com/usegelato/gelato) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Inkdrop](https://www.inkdrop.info/) - The note-taking app for Markdown lovers.
 - [KanjiWidget](https://platwa.github.io/KanjiWidget/) - Keeps Japanese kanji on the desktop with active recall, FSRS reviews, and Anki import. [![Open-Source Software][oss icon]](https://github.com/platwa/KanjiWidget) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [KatMouse](http://www.ehiti.de/katmouse/) - Utility that enables "universal scrolling" in Windows: scrolling does not need the window to be active/clicked first (i.e. how it works in macOS and Linux) ![Freeware][freeware icon] ![Freeware][freeware icon light]
@@ -333,6 +352,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Koru](https://www.koru.do) - Local-first workspace for notes, docs and files, built natively in Rust, with imports from Evernote, Notion and OneNote and no account required. [![Open-Source Software][oss icon]](https://github.com/koruworks/mono) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Launchy](http://www.launchy.net/) - The Open Source Keystroke Launcher. [![Open-Source Software][oss icon]](https://github.com/OpenNingia/Launchy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Listary](http://www.listary.com/) - Keep files at your fingertips. An unique search utility.
+- [LUCI](https://luci.memories.ai) - Local-first desktop screen memory and bot-free meeting note-taker for standard Windows 10/11 PCs (no Copilot+ NPU required), with native Foundry Local, Ollama, and LM Studio support plus agent memory integrations.
 - [Luna](https://github.com/adrianmteo/Luna) - Automatic dark mode for Windows 10.
 - [MeetWave](https://meetwave.io) - Records meetings without a joining bot and turns them into summaries with action items.
 - [MultiCommander](http://multicommander.com/) - File Manager for Professionals. ![Freeware][freeware icon] ![Freeware][freeware icon light]
@@ -340,15 +360,20 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Ninite](https://ninite.com/) - The easiest, fastest way to update or install software. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [One Commander](http://onecommander.com/) - File manager featuring miller columns and dual-pane views. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Orkas](https://orkas.ai?source=gh-winapps) - Local-first desktop AI workforce that coordinates specialist agents through one chat. [![Open-Source Software][oss icon]](https://github.com/Orkas-AI/Orkas) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Praxi-Bot](https://emreocel.com/projeler/praxi-bot/) - Local-first AI agent platform built with Rust and Tauri that runs AI agents on your own machine. [![Open-Source Software][oss icon]](https://github.com/emreocell/Praxi-Bot) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [ReMynd](https://remyndai.com) - Local photographic memory desktop app for macOS and Windows with searchable screen history and free MCP/CLI access for AI agents.
 - [RightWheel](https://chautnus.github.io/RightWheel/) - Mouse shortcut panel for Windows — hold right-click and scroll to instantly launch apps, trigger shortcuts, run commands and open URLs without touching the keyboard. Supports folder submenus, shell commands, import templates, and 9 languages. Portable single .exe, no install required.
 - [Screenpipe](https://screenpipe.com/) - Records screen and audio locally for searchable computer history and AI-assisted recall.
 - [ScribeDrop](https://github.com/DJsluxx/scribedrop) - Free, open-source Whisper GUI that transcribes audio/video to TXT/SRT/VTT locally, fully offline after a one-time model download. [![Open-Source Software][oss icon]](https://github.com/DJsluxx/scribedrop) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [SPAN Finder](https://github.com/LumiBearStudio/SpanFinder) - macOS Finder-style Miller Columns file explorer with multi-tab, split view, and 10 themes. [![Open-Source Software][oss icon]](https://github.com/LumiBearStudio/SpanFinder) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Scoop](https://github.com/lukesampson/scoop) - A command-line installer for Windows. [![Open-Source Software][oss icon]](https://github.com/lukesampson/scoop) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Simplenote](https://simplenote.com/) - Simple cross-platform note taking app with cloud-based syncing. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [TaBear](https://www.tabear.app/) - Browser picker that routes each link to the right browser or profile by domain or source app, with local SafeLinks unwrapping. [![Open-Source Software][oss icon]](https://github.com/rgdevment/LinkUnbound) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Taskade](https://taskade.com/) - Smart task lists with real-time cross-platform syncing and team collaboration. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Tempro](https://tempro.angleford.co/) - Automatic time tracker based on the idea of ActivityWatch that sorts your time into projects and kinds of activity, with an encrypted local database. [![Open-Source Software][oss icon]](https://github.com/Piwqust/tempro) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Total Commander](https://www.ghisler.com/) - The best file manager for Windows.
 - [Weiyu](https://github.com/Sutera-Diffusus/WeChat-daily) - Local-first Windows workspace for turning WeChat messages into daily briefings, with history search, AI-assisted analysis, speech-to-text, and installer or portable builds. [![Open-Source Software][oss icon]](https://github.com/Sutera-Diffusus/WeChat-daily) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Whisper Transcriber Suite](https://whisper-transcriber-suite.com/) - Transcribe audio and video locally with Whisper, label speakers and export TXT, DOCX or SRT/VTT subtitles, also for whole folders. [![Open-Source Software][oss icon]](https://github.com/Milomilo777/whisper-transcriber-suite) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WindowAssist](https://github.com/DOBOFood/WindowAssist) - Per-monitor virtual desktops, a drag-and-drop window overview, a floating scratchpad and AltSnap-style drag and resize. [![Open-Source Software][oss icon]](https://github.com/DOBOFood/WindowAssist) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [WordWeb](http://wordweb.info/) - A very good English dictionary for windows. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Wox](http://www.wox.one/) - An effective launcher for windows. [![Open-Source Software][oss icon]](https://github.com/Wox-launcher/Wox/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
@@ -389,6 +414,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [APE Viewer](https://apeviewer.com/?utm_source=awesome-windows-champagne) - Windows 10/11 remote desktop with sound, file transfer and Xbox-style controllers. Free shows one screen at a time; optional Premium opens every monitor at once. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Aperture](https://stylebending.github.io/Aperture/) - Diagnostic tui for Windows power users. [![Open-Source Software][oss icon]](https://github.com/stylebending/Aperture) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Bandicam](https://www.bandicam.com) - Recording software allowing easy video recording of both desktop and 3D apps simultaneously.
+- [Barograph](https://github.com/Tsprnay/barograph) - Task Manager style CPU, memory, disk, network and GPU graphs right on the taskbar. [![Open-Source Software][oss icon]](https://github.com/Tsprnay/barograph) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [BCUninstaller](https://www.bcuninstaller.com/) - Bulk Crap Uninstaller - A free and open-source app uninstaller. Remove large amounts of unwanted applications quickly. [![Open-Source Software][oss icon]](https://github.com/Klocman/Bulk-Crap-Uninstaller) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Carnac](http://code52.org/carnac/) - The easiest way to record keystrokes during any screen recording.
 - [CleanMyPC](http://macpaw.com/cleanmypc) - A clean computer in no time.
@@ -414,8 +440,11 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [HWMonitor](http://www.cpuid.com/softwares/hwmonitor.html) - A hardware monitoring program that reads PC systems main health sensors : voltages, temperatures, fans speed.
 - [IrfanView](http://www.irfanview.com/) - A very fast, small, compact and innovative graphic viewer for Windows.
 - [iScribby](https://iscribby.com/) - A neat little application that allows you to draw over anything on your screen (fullscreen apps included), while staying as unobtrusive as possible. ![Freeware][freeware icon light]
+- [Keymorph](https://keymorph.app) - Maps keyboard and mouse to a virtual PS4, PS5, or Switch Pro Controller using ViGEm. No hardware adapter required.
 - [LeanFPS](https://leanfps.com/) - Windows 10/11 game optimizer with ETW FPS measurement and individually reversible tweaks. [![Open-Source Software][oss icon]](https://github.com/Jamailar/leanfps)
+- [Ledge](https://github.com/mansory66/ledge) - Interactive 3D iPhone and iPad mirroring and mouse/keyboard control widget for Windows. [![Open-Source Software][oss icon]](https://github.com/mansory66/ledge) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LICEcap](http://www.cockos.com/licecap/) - Animated screen captures and save them directly to .GIF
+- [Lidless](https://yang-yty123.github.io/screen-off-keep-awake/) - Really powers off the laptop's internal display (backlight off) while the machine keeps running at full speed, so overnight builds and AI jobs are not interrupted; any key wakes it and the screen is never locked. [![Open-Source Software][oss icon]](https://github.com/Yang-YTY123/screen-off-keep-awake) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LightBulb](https://github.com/Tyrrrz/LightBulb) - Reduces eyestrain by adjusting gamma based on the current time
 - [Link Shell Extension](http://schinagl.priv.at/nt/hardlinkshellext/hardlinkshellext.html) - Create symlinks from Explorer.
 - [Lume](https://protagonistlabs.app/lume/) - Keyboard app launcher on Alt+Space. [![Open-Source Software][oss icon]](https://github.com/limburatorul/lume) ![Freeware][freeware icon] ![Freeware][freeware icon light]
@@ -425,6 +454,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [PowerPlanSwitcher](https://www.microsoft.com/en-us/store/p/powerplanswitcher/9nblggh556l3) - Provides a quick UI for switching power schemas & automatic switch on AC-plug-in on Windows10. [![Open-Source Software][oss icon]](https://github.com/petrroll/PowerSwitcher)
 - [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) - Discover which program has a particular file or directory open. Process Explorer shows you information about which handles and DLLs processes have opened or loaded.
 - [qBittorrent](https://qbittorrent.org/) - Free and reliable P2P Bittorrent client.
+- [Ram Control Center](https://github.com/ecfc2015/Ram-Control-Center) - Free, open-source (MIT) Windows 10/11 RAM optimizer, reversible tweaks, WizTree-style Disk Treemap, and isolated Browser Intelligence Lab. [![Open-Source Software][oss icon]](https://github.com/ecfc2015/Ram-Control-Center) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Retroshare](https://retroshare.cc/) - A platform for secure communications and file sharing between friends. [![Open-Source Software][oss icon]](https://github.com/RetroShare/RetroShare)
 - [rimraf](https://www.npmjs.com/package/rimraf) - A deep deletion module for node. Help to delete files and folders with very long paths
 - [Rufus](https://rufus.akeo.ie/) - Create bootable USB drives the easy way.
@@ -442,6 +472,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [SpaceScan](https://protagonistlabs.app/spacescan/) - Disk space analyzer that reads the NTFS Master File Table to map a whole drive in seconds, with a duplicate finder. [![Open-Source Software][oss icon]](https://github.com/limburatorul/spacescan) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Speccy](https://www.piriform.com/speccy) -Detailed statistics on every piece of hardware in your computer.
 - [SpeedCrunch](http://speedcrunch.org/) - The best and only calculator you'll need, completely stripped down of unnecessary UI clutter. [![Open-Source Software][OSS Icon]](https://bitbucket.org/heldercorreia/speedcrunch/) ![Freeware][Freeware Icon]
+- [Syrin clean](https://sovergarden-dev.github.io/syrin-clean/) - Read-only Windows storage, startup, memory, and hardware auditing tool with approval-gated file quarantine and bilingual offline HTML reports. [![Open-Source Software][oss icon]](https://github.com/sovergarden-dev/syrin-clean) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Sysinternals Suite](https://technet.microsoft.com/en-us/sysinternals/bb842062) - Tool suite by Mark Russinovich that provides access to Windows internals for troubleshooting: processes, physical ports, disk activity etc.
 - [Sysoptimizer](https://protagonistlabs.app/sysoptimizer/) - Reversible Windows tweaks, cleanup, services and startup management. [![Open-Source Software][oss icon]](https://github.com/limburatorul/sysoptimizer) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [ueli](https://ueli.app/#/) - A powerful keystroke launcher for Windows. 
@@ -467,19 +498,24 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 
 ### Video
 
+- [01GATE Player](https://01gate.com/guides/soft/01gate-player/) - Lightweight Liquid Glass audio & video player with native DWM Acrylic blur, Auto-Mini PiP on Alt+Tab, hold-to-2x speed, and 34 color themes. [![Open-Source Software][oss icon]](https://github.com/01gate-dev/01gate-player) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Arroxy](https://orionus.dev/arroxy/) - Video and audio downloader for YouTube and other yt-dlp-supported sites, with playlist, channel and subtitle support. [![Open-Source Software][oss icon]](https://github.com/antonio-orionus/Arroxy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - Professional video creation software for editing, visual effects, color correction, and audio post production. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Flowtake](https://jnx03.github.io/Flowtake/) - Local-first screen recorder and timeline editor with local MP4 export. [![Open-Source Software][oss icon]](https://github.com/JNX03/Flowtake)
 - [HandBrake](http://handbrake.fr/) - High performance video encoding and conversion tools with a nice GUI. [![Open-Source Software][oss icon]](https://github.com/HandBrake/HandBrake)
 - [K-Lite Codecs](http://www.codecguide.com/download_kl.htm) - Collection of DirectShow filters, VFW/ACM codecs, and tools.
 - [LiveFaceSwap AI](https://livefaceswap.ai/) - Real-time AI face swap app with web preview and a Windows client that outputs a virtual camera for compatible streaming, meeting, and video-call apps such as OBS.
+- [Moonbow](https://moonbow.angleford.co/) - Media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents and magnet links. [![Open-Source Software][oss icon]](https://github.com/Piwqust/moonbow) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [mpv](http://mpv.io/) - Media player. [![Open-Source Software][oss icon]](https://github.com/mpv-player/mpv)
+- [Oil Studio](https://studio.oiloil.org/en/auto-zoom-screen-recorder-windows/) - Native Windows 11 & macOS screen recorder with click auto-zoom, spring cursor, local offline Whisper transcript editing, and a built-in CLI. Free trial, one-time purchase.
 - [Olive Video Editor](https://www.olivevideoeditor.org/) - Open source cross-platform non-linear video editor. [![Open-Source Software][oss icon]](https://github.com/olive-editor/olive) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Open Broadcaster Software](https://obsproject.com/) - Free and open source software for video recording and live streaming. [![Open-Source Software][oss icon]](https://github.com/jp9000/OBS)
 - [PotPlayer](http://potplayer.daum.net/) - Multimedia player with a wide collection of codecs which also offers extensive configuration options for users.
 - [ScreenToGif](http://www.screentogif.com/) - ScreenToGif allows you to record a selected area of your screen and save it as a gif or video. [![Open-Source Software][oss icon]](https://github.com/NickeManarin/ScreenToGif/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Sekans](https://sekansmedia.com) - Video editor for long recordings that cuts silences and filler words automatically, with a reviewable cut list, captions and chapter suggestions. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Shotcut](https://www.shotcut.org/download/) - Open source cross-platform video editor. [![Open-Source Software][oss icon]](https://github.com/mltframework/shotcut) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [SMPlayer](https://sourceforge.net/projects/smplayer/) - Multimedia player that can save different preferences for any single video. [![Open-Source Software][oss icon]](https://sourceforge.net/p/smplayer/code/HEAD/tree/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [VanishCam](https://virtualriotc.github.io/Vanish-cam/) - Offline virtual camera that dissolves you into a 3D cloud of smoke in Zoom, Teams, or Google Meet on a peace sign, namaste, or wave gesture. [![Open-Source Software][oss icon]](https://github.com/Virtualriotc/Vanish-cam) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Video Downloader for PowerToys Run](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) - Download videos from YouTube and 1000+ sites straight from the PowerToys Run launcher (Alt+Space, type `dl <url>`). [![Open-Source Software][oss icon]](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [VLC](http://www.videolan.org/vlc/index.html) - Multimedia player and framework that plays DVDs, Audio CDs, VCDs, and various streaming protocols. [![Open-Source Software][oss icon]](https://github.com/NickeManarin/ScreenToGif/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Videotape](https://usuaia.com/videotape) - Video player for windows 10 focused on simplicity with a beautiful and easy to use interface.
