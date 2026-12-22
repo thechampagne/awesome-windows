@@ -454,6 +454,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Process Explorer](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) - Discover which program has a particular file or directory open. Process Explorer shows you information about which handles and DLLs processes have opened or loaded.
 - [qBittorrent](https://qbittorrent.org/) - Free and reliable P2P Bittorrent client.
 - [Ram Control Center](https://github.com/ecfc2015/Ram-Control-Center) - Free, open-source (MIT) Windows 10/11 RAM optimizer, reversible tweaks, WizTree-style Disk Treemap, and isolated Browser Intelligence Lab. [![Open-Source Software][oss icon]](https://github.com/ecfc2015/Ram-Control-Center) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Remio](https://remio.net/?ct=gh-awesome-windows) - Free remote desktop for Mac, Windows and Linux: control your Mac or PC from any screen.
 - [Retroshare](https://retroshare.cc/) - A platform for secure communications and file sharing between friends. [![Open-Source Software][oss icon]](https://github.com/RetroShare/RetroShare)
 - [rimraf](https://www.npmjs.com/package/rimraf) - A deep deletion module for node. Help to delete files and folders with very long paths
 - [Rufus](https://rufus.akeo.ie/) - Create bootable USB drives the easy way.
