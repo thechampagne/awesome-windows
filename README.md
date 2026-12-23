@@ -333,6 +333,7 @@
 - [CommandTrayHost](https://github.com/rexdf/CommandTrayHost) - A Command Line program monitor systray for Windows. [![Open-Source Software][oss icon]](https://github.com/rexdf/CommandTrayHost) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [CoPanda](https://www.copanda.app/) - Clipboard manager with a searchable local history, offline OCR for screenshots, paste transforms, no account and no telemetry. [![Open-Source Software][oss icon]](https://github.com/rgdevment/CopyPaste) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [CopyQ](https://hluk.github.io/CopyQ/) - Clipboard manager with advanced features. [![Open-Source Software][oss icon]](https://github.com/hluk/CopyQ) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Cue by Sophon](https://heycue.io/) - Push-to-talk desktop voice dictation, voice coding, and consent-first bot-free meeting notes for Windows 10/11 with on-device Gemma 4 text polishing.
 - [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager.
 - [Easy Window Switcher](https://neosmart.net/EasySwitch/) - Switch between application instances, fast.
 - [Everything](http://www.voidtools.com/) - The fastest file/folder search tool by name.
