@@ -179,6 +179,7 @@
 - [TailBlazer](https://github.com/RolandPheasant/TailBlazer) - A small fast tool for browsing through logs [![Open-Source Software][oss icon]](https://github.com/RolandPheasant/TailBlazer) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [TortoiseGit](https://tortoisegit.org/) - Git client with full shell integration. [![Open-Source Software][oss icon]](https://github.com/tortoisegit/tortoisegit/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Tower](https://www.git-tower.com/windows) - Tower - the most powerful Git client for Mac and Windows.
+- [UsageLoop](https://benthompsondev.github.io/usageloop/) - Tray app for monitoring ChatGPT/Codex, Claude Code, and Antigravity usage limits, with opt-in Codex 5-hour window scheduling before work. [![Open-Source Software][oss icon]](https://github.com/benthompsondev/usageloop) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Vagrant](https://www.vagrantup.com/) - A tool for building and managing virtual machines. [![Open-Source Software][oss icon]](https://github.com/mitchellh/vagrant)
 - [Velocity](http://velocity.silverlakesoftware.com/) - Offline API Documentation Tool. (like [Dash](https://kapeli.com/dash) for macOS)
 - [Visual Studio Code](https://code.visualstudio.com/) - Lightweight Source Code Editor. [![Open-Source Software][oss icon]](https://github.com/Microsoft/vscode) ![Freeware][freeware icon] ![Freeware][freeware icon light]
