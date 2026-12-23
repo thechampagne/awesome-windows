@@ -494,6 +494,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 ### Proxy and VPN Tools
 
 - [Algo](https://github.com/trailofbits/algo) - Personal IPSEC VPN in the cloud.
+- [URnetwork](https://ur.io) - Decentralized VPN whose traffic exits through members' devices. [![Open-Source Software][oss icon]](https://github.com/urnetwork/windows)
 
 ### Video
 
