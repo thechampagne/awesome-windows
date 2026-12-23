@@ -162,6 +162,7 @@
 - [NSudo](https://github.com/M2Team/NSudo/) - A Powerful System Administration Tool. [![Open-Source Software][oss icon]](https://github.com/M2Team/NSudo/)
 - [Open Server](https://ospanel.io/) - Portable server platform and software environment (like MAMP, XAMPP, WAMP and very user friendly). ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [OpenTokenUsage](https://opentokenusage.app) - Tray app showing session and weekly usage limits, reset times, and pace for Claude Code, Codex, Cursor, GitHub Copilot, and other AI coding subscriptions. [![Open-Source Software][oss icon]](https://github.com/PowerUserZ/OpenTokenUsage) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [pi-n](https://github.com/zhexusun10/pi-n) - Low-overhead coding workbench powered by Pi, with a Rust scheduler for parallel agents and Git workspace handoffs. [![Open-Source Software][oss icon]](https://github.com/zhexusun10/pi-n) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Pixie](http://www.nattyware.com/pixie.php) - A simple color picker for developers.
 - [pngquant](https://pngquant.org/) - Apply lossy compression on PNG files with or wi
 - [PostgreSQL Database](http://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools) - A comprehensive list of tools.
