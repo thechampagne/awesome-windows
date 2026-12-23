@@ -235,6 +235,7 @@
 
 - [0 A.D.](https://play0ad.com/) - A free, open-source real-time strategy game of ancient warfare. [![Open-Source Software][oss icon]](https://github.com/0ad/0ad) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Awesome Games](https://github.com/leereilly/games) - List of games hosted on Github. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [ClaimShelf](https://github.com/Engerran-Software/ClaimShelf) - Finds and claims free-to-keep games on Epic Games Store, Steam, GOG and IndieGala. [![Open-Source Software][oss icon]](https://github.com/Engerran-Software/ClaimShelf) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Freeciv](http://www.freeciv.org/) - A Free and Open Source empire-building strategy game inspired by the history of human civilization. [![Open-Source Software][oss icon]](https://github.com/freeciv/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Godot Engine](https://godotengine.org/) - Free and open source game engine. Easy to get started and flexible for intermediate users. [![Open-Source Software][oss icon]](https://github.com/godotengine/godot) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GOG](https://www.gog.com/) - DRM-free game store with a lot of old games but also has a rich collection of new games.
