@@ -494,6 +494,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 ### Proxy and VPN Tools
 
 - [Algo](https://github.com/trailofbits/algo) - Personal IPSEC VPN in the cloud.
+- [Nova VPN](https://saltbox-studio.github.io/nova-vpn/) - Free open source VPN client for Windows and Android with no account or signup. [![Open-Source Software][oss icon]](https://github.com/saltbox-studio/nova-vpn) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### Video
 
