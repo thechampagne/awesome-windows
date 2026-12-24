@@ -504,6 +504,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [HandBrake](http://handbrake.fr/) - High performance video encoding and conversion tools with a nice GUI. [![Open-Source Software][oss icon]](https://github.com/HandBrake/HandBrake)
 - [K-Lite Codecs](http://www.codecguide.com/download_kl.htm) - Collection of DirectShow filters, VFW/ACM codecs, and tools.
 - [LiveFaceSwap AI](https://livefaceswap.ai/) - Real-time AI face swap app with web preview and a Windows client that outputs a virtual camera for compatible streaming, meeting, and video-call apps such as OBS.
+- [LunarClip](https://lunarclip.com/) - Creates captioned vertical clips from long recordings on Windows.
 - [Moonbow](https://moonbow.angleford.co/) - Media player built on libmpv for films, series and music, with a library, subtitle search and playback of torrents and magnet links. [![Open-Source Software][oss icon]](https://github.com/Piwqust/moonbow) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [mpv](http://mpv.io/) - Media player. [![Open-Source Software][oss icon]](https://github.com/mpv-player/mpv)
 - [Oil Studio](https://studio.oiloil.org/en/auto-zoom-screen-recorder-windows/) - Native Windows 11 & macOS screen recorder with click auto-zoom, spring cursor, local offline Whisper transcript editing, and a built-in CLI. Free trial, one-time purchase.
