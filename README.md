@@ -489,7 +489,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 ### Proxy and VPN Tools
 
 - [Algo](https://github.com/trailofbits/algo) - Personal IPSEC VPN in the cloud.
-- [Proxy Workbench](https://davidvoitenko.github.io/proxy-workbench/) - Finds free proxies, checks them on the site you need and lets you use them right away. [![Open-Source Software][oss icon]](https://github.com/DavidVoitenko/proxy-workbench) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Proxy Workbench](https://davidvoitenko.github.io/proxy-workbench/) - Free VPN and free proxies in one app. It finds the servers itself, checks them and keeps the ones that work now. [![Open-Source Software][oss icon]](https://github.com/DavidVoitenko/proxy-workbench) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### Video
 
