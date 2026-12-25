@@ -236,6 +236,7 @@
 - [0 A.D.](https://play0ad.com/) - A free, open-source real-time strategy game of ancient warfare. [![Open-Source Software][oss icon]](https://github.com/0ad/0ad) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Awesome Games](https://github.com/leereilly/games) - List of games hosted on Github. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Freeciv](http://www.freeciv.org/) - A Free and Open Source empire-building strategy game inspired by the history of human civilization. [![Open-Source Software][oss icon]](https://github.com/freeciv/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [GIN TONIC AMERICA](https://ardu01.github.io/gin-tonic-america/) - Open-source Windows launcher and runtime for playing your own copy of an Xbox Series title, tuned for 12 GB graphics cards. [![Open-Source Software][oss icon]](https://github.com/ardu01/gin-tonic-america) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Godot Engine](https://godotengine.org/) - Free and open source game engine. Easy to get started and flexible for intermediate users. [![Open-Source Software][oss icon]](https://github.com/godotengine/godot) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GOG](https://www.gog.com/) - DRM-free game store with a lot of old games but also has a rich collection of new games.
 - [Itch.io](https://itch.io/app/) - Install, update and play indie games. [![Open-Source Software][oss icon]](https://github.com/itchio/itch) ![Freeware][freeware icon] ![Freeware][freeware icon light]
