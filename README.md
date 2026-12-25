@@ -316,6 +316,7 @@
 
 ### Productivity
 
+- [AegisFiles](https://github.com/byahmadammar/aegisfiles) - Portable file manager with Arabic RTL support and a read-only MCP server, based on RustyFiles. [![Open-Source Software][oss icon]](https://github.com/byahmadammar/aegisfiles) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [AI Dictation](https://aidictation.com) - Voice-to-text app with a configurable global shortcut for supported Windows applications. [![Open-Source Software][oss icon]](https://github.com/writingmate/aidictation)
 - [AI Novel Writer](https://www.orz.md/ai-novel-writer/) - Organizes characters, worldbuilding, outlines, chapter drafting, review and revision in a Windows desktop writing app. [![Open-Source Software][oss icon]](https://github.com/EthanYoQ/AI-Novel-Writer) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Alpha File Manager](https://www.aiec.fun/alpha-file-manager/) - Modern file manager with a permanent folder tree, recursive folder comparison and sync, SFTP/FTP/FTPS and an MCP server for AI assistants. [![Open-Source Software][oss icon]](https://github.com/kizemo/alpha-file-manager) ![Freeware][freeware icon] ![Freeware][freeware icon light]
