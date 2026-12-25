@@ -350,6 +350,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Keypirinha](http://keypirinha.com/) - A fast launcher for keyboard ninjas on Windows. You can think of Keypirinha as an alternative to _Launchy_ and a cousin of _Alfred_. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Koru](https://www.koru.do) - Local-first workspace for notes, docs and files, built natively in Rust, with imports from Evernote, Notion and OneNote and no account required. [![Open-Source Software][oss icon]](https://github.com/koruworks/mono) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Launchy](http://www.launchy.net/) - The Open Source Keystroke Launcher. [![Open-Source Software][oss icon]](https://github.com/OpenNingia/Launchy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Lemongraph](https://www.lemongraph.dev) - Personal task manager and meeting point for daily priorities and agents; turns email and meeting notes into action items with context attached.
 - [Listary](http://www.listary.com/) - Keep files at your fingertips. An unique search utility.
 - [LUCI](https://luci.memories.ai) - Local-first desktop screen memory and bot-free meeting note-taker for standard Windows 10/11 PCs (no Copilot+ NPU required), with native Foundry Local, Ollama, and LM Studio support plus agent memory integrations.
 - [Luna](https://github.com/adrianmteo/Luna) - Automatic dark mode for Windows 10.
