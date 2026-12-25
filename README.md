@@ -415,6 +415,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Bandicam](https://www.bandicam.com) - Recording software allowing easy video recording of both desktop and 3D apps simultaneously.
 - [Barograph](https://github.com/Tsprnay/barograph) - Task Manager style CPU, memory, disk, network and GPU graphs right on the taskbar. [![Open-Source Software][oss icon]](https://github.com/Tsprnay/barograph) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [BCUninstaller](https://www.bcuninstaller.com/) - Bulk Crap Uninstaller - A free and open-source app uninstaller. Remove large amounts of unwanted applications quickly. [![Open-Source Software][oss icon]](https://github.com/Klocman/Bulk-Crap-Uninstaller) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [BudsBar](https://github.com/megatocha/BudsBar) - Headphone battery and the time left on the Windows 11 taskbar, for Galaxy Buds, AirPods and other Bluetooth headphones. [![Open-Source Software][oss icon]](https://github.com/megatocha/BudsBar) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Carnac](http://code52.org/carnac/) - The easiest way to record keystrokes during any screen recording.
 - [CleanMyPC](http://macpaw.com/cleanmypc) - A clean computer in no time.
 - [CPU-Z](http://www.cpuid.com/softwares/cpu-z.html) - A free all-in-one CPU monitoring tool. ![Freeware][freeware icon] ![Freeware][freeware icon light]
