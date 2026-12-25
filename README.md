@@ -440,6 +440,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [IrfanView](http://www.irfanview.com/) - A very fast, small, compact and innovative graphic viewer for Windows.
 - [iScribby](https://iscribby.com/) - A neat little application that allows you to draw over anything on your screen (fullscreen apps included), while staying as unobtrusive as possible. ![Freeware][freeware icon light]
 - [Keymorph](https://keymorph.app) - Maps keyboard and mouse to a virtual PS4, PS5, or Switch Pro Controller using ViGEm. No hardware adapter required.
+- [Kumquat](https://iandifilippo.github.io/Kumquat/) - Convert files by dragging them onto a ring of formats: images, PDFs, documents, spreadsheets, video and audio, all offline. [![Open-Source Software][oss icon]](https://github.com/iandifilippo/Kumquat) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LeanFPS](https://leanfps.com/) - Windows 10/11 game optimizer with ETW FPS measurement and individually reversible tweaks. [![Open-Source Software][oss icon]](https://github.com/Jamailar/leanfps)
 - [Ledge](https://github.com/mansory66/ledge) - Interactive 3D iPhone and iPad mirroring and mouse/keyboard control widget for Windows. [![Open-Source Software][oss icon]](https://github.com/mansory66/ledge) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LICEcap](http://www.cockos.com/licecap/) - Animated screen captures and save them directly to .GIF
