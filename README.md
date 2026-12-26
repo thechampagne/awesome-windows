@@ -518,6 +518,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Video Downloader for PowerToys Run](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) - Download videos from YouTube and 1000+ sites straight from the PowerToys Run launcher (Alt+Space, type `dl <url>`). [![Open-Source Software][oss icon]](https://github.com/ruslanlap/PowerToysRun-VideoDownloader) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [VLC](http://www.videolan.org/vlc/index.html) - Multimedia player and framework that plays DVDs, Audio CDs, VCDs, and various streaming protocols. [![Open-Source Software][oss icon]](https://github.com/NickeManarin/ScreenToGif/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Videotape](https://usuaia.com/videotape) - Video player for windows 10 focused on simplicity with a beautiful and easy to use interface.
+- [VODForge](https://getvodforge.com/?ref=awesome-windows) - Download videos and playlists, browse a local library, and search saved captions to jump to a moment. [![Open-Source Software][oss icon]](https://github.com/SnowfallHD/vodforge)
 
 ## Setup
 
