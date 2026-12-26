@@ -269,6 +269,7 @@
 - [EazyReader](https://eazyreader.ai) - Free Markdown reader for Mac and PC that opens .md files in a calm reading view, with Reading Rooms to group plans, notes and specs. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GNU Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable, free/libre text editor — and more. [![Open-Source Software][oss icon]](https://savannah.gnu.org/projects/emacs/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [GVim](http://www.vim.org/download.php#pc) - (G)Vim is a highly configurable text editor built to enable efficient text editing. [![Open-Source Software][oss icon]](https://github.com/vim/vim) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [LeanMark](https://abooodbah.github.io/leanmark/) - Markdown viewer with offline GitHub-flavored Markdown and Mermaid rendering. [![Open-Source Software][oss icon]](https://github.com/abooodbah/leanmark) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Light Table](http://lighttable.com/) - A customizable editor with instant feedback and showing data values flow through your code. [![Open-Source Software][oss icon]](https://github.com/LightTable/LightTable) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [MDLook](https://mdlook.com) - Portable, fully offline Markdown editor for Windows using WebView2.
 - [Neovim](https://neovim.io/) - literally the future of vim [![Open-Source Software][oss icon]](https://github.com/neovim/neovim) ![Freeware][freeware icon] ![Freeware][freeware icon light]
