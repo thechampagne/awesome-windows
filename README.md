@@ -98,6 +98,7 @@
 ### Customization
 
 - [7+ Taskbar Tweaker](http://rammichael.com/7-taskbar-tweaker) - Allows to customize and extend Windows taskbar functionality with various productivity enhancements. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Barrette](https://github.com/Leeevai/barrette) - Notch at the top of the screen with music, clipboard history, a file shelf and system stats. [![Open-Source Software][oss icon]](https://github.com/Leeevai/barrette) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Classic Start](https://github.com/passionate-coder/Classic-Start) - Use Start Menu and Explorer like it's 2000. [![Open-Source Software][oss icon]](https://github.com/passionate-coder/Classic-Start) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Clover](http://en.ejie.me/) - Add multi-tab functionality to Windows Explorer. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Cromaleta](https://sleepyyhctrr.github.io/cromaleta/) - Color-code folders, apply 70 curated designs, preview in Explorer and undo whole batches. [![Open-Source Software][oss icon]](https://github.com/sleepyyhctrr/cromaleta) ![Freeware][freeware icon] ![Freeware][freeware icon light]
