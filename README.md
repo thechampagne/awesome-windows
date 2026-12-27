@@ -335,6 +335,7 @@
 - [CoPanda](https://www.copanda.app/) - Clipboard manager with a searchable local history, offline OCR for screenshots, paste transforms, no account and no telemetry. [![Open-Source Software][oss icon]](https://github.com/rgdevment/CopyPaste) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [CopyQ](https://hluk.github.io/CopyQ/) - Clipboard manager with advanced features. [![Open-Source Software][oss icon]](https://github.com/hluk/CopyQ) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Ditto](http://ditto-cp.sourceforge.net/) - Clipboard manager.
+- [DittoRs](https://github.com/maoxiao0314/DittoRs) - Clipboard manager with searchable history, offline OCR and read-only Ditto imports. [![Open-Source Software][oss icon]](https://github.com/maoxiao0314/DittoRs) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Easy Window Switcher](https://neosmart.net/EasySwitch/) - Switch between application instances, fast.
 - [Everything](http://www.voidtools.com/) - The fastest file/folder search tool by name.
 - [Executor.dk](http://executor.dk/) - A free multi purpose customizable and light-weight launcher. ![Freeware][freeware icon] ![Freeware][freeware icon light]
