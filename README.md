@@ -62,6 +62,7 @@
 - [Kodi](https://kodi.tv/) - Free and Open Source home theatre software. [![Open-Source Software][oss icon]](https://github.com/xbmc) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Loopea](https://useloopea.com/) - Free royalty-free sample browser with BPM and key preview and drag to any DAW. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Mixxx](http://mixxx.org/) - Free DJ software that gives you everything you need to perform live mixes, veritable alternative to Traktor. [![Open-Source Software][oss icon]](https://github.com/mixxxdj/mixxx) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [MicDrop](https://maskarauder.com/micdrop/) - Wi-Fi audio bridge that turns an Android phone or iPhone into a wireless speaker and microphone for Windows 11. [![Open-Source Software][oss icon]](https://github.com/maskarauder/MicDrop)
 - [Musicbee](http://getmusicbee.com/) - Like iTunes but better than iTunes.
 - [MusicBrainz Picard](https://picard.musicbrainz.org/) - Picard is a cross-platform music tagger that looks up and rewrite metadata tags. [![Open-Source Software][oss icon]](https://github.com/metabrainz/picard) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [MyMusik](https://mymusik.app/) - Plays and organizes a personal music collection offline, with audio format conversion and optional cloud sync.
