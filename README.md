@@ -399,6 +399,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [MTPuTTY](http://ttyplus.com/multi-tabbed-putty/) - Multi-Tabbed PuTTY.
 - [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) - SSH and telnet client.
 - [Terminus](https://eugeny.github.io/terminus/) - modern, highly configurable terminal app based on web technologies. [![Open-Source Software][oss icon]](https://github.com/Eugeny/terminus) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [VeyShell](https://veyshell.tech/en/) - SSH and SFTP client with live server metrics and optional self-hosted profile sync. [![Open-Source Software][oss icon]](https://github.com/1atex/VeyShell) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Warp](https://www.warp.dev/) - Warp is a modern, Rust-based terminal with AI built in so you and your team can build great software, faster. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [treepp](https://github.com/Water-Run/treepp) - A modern Windows `tree` replacement with diff-level compatibility, modern features like `.gitignore` support, and significantly faster performance.
 - [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701) - Microsoft's official new terminal for Windows. [![Open-Source Software][oss icon]](https://github.com/microsoft/terminal) ![Freeware][freeware icon] ![Freeware][freeware icon light]
