@@ -203,6 +203,7 @@
 - [MarkView](https://markview.io) - Free Markdown reader with Mermaid diagrams and LaTeX equations. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Microsoft Office](http://www.office.com) - Microsoft's own productivity suite.
 - [NitroPDF](https://www.gonitro.com/pdf-reader) - The best PDF Reader you'll ever get.
+- [OmniDoc](https://omnidoc.top/) - Free desktop office suite and layout-preserving AI document translator for PDF, Word (.docx), PowerPoint (.pptx), Excel (.xlsx), LaTeX, EPUB, and more (22 formats, 259 languages) with offline editing and an optional local MCP server. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [OnlyOffice](https://www.onlyoffice.com/) - The most complete and feature-rich office and productivity suite. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [OpenOffice](https://www.openoffice.org/) - Software suite for word processing, spreadsheets, presentations, graphics, databases and more. [![Open-Source Software][oss icon]](http://openoffice.apache.org/source.html) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Sumatra PDF](http://www.sumatrapdfreader.org/free-pdf-reader.html) - PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ, CBR reader. [![Open-Source Software][oss icon]](https://github.com/sumatrapdfreader/sumatrapdf) ![Freeware][freeware icon] ![Freeware][freeware icon light]
