@@ -357,6 +357,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [MeetWave](https://meetwave.io) - Records meetings without a joining bot and turns them into summaries with action items.
 - [MultiCommander](http://multicommander.com/) - File Manager for Professionals. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [NeatCopy](https://stonell1.github.io/neatcopy-website/) - Windows tray clipboard text processor with local cleanup rules and LLM prompts. [![Open-Source Software][oss icon]](https://github.com/StoneLL1/NeatCopy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [NexusSpace](https://github.com/Robby56962354/nexusspace) - Offline endless whiteboard for notes, tasks and long texts. [![Open-Source Software][oss icon]](https://github.com/Robby56962354/nexusspace) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Ninite](https://ninite.com/) - The easiest, fastest way to update or install software. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [One Commander](http://onecommander.com/) - File manager featuring miller columns and dual-pane views. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Orkas](https://orkas.ai?source=gh-winapps) - Local-first desktop AI workforce that coordinates specialist agents through one chat. [![Open-Source Software][oss icon]](https://github.com/Orkas-AI/Orkas) ![Freeware][freeware icon] ![Freeware][freeware icon light]
