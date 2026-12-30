@@ -88,6 +88,7 @@
 - [7+ Taskbar Tweaker](http://rammichael.com/7-taskbar-tweaker) - 允许自定义和扩展Windows任务栏功能，并具有各种生产力增强功能。 ![Freeware][Freeware Icon]
 - [Classic Start](https://github.com/passionate-coder/Classic-Start) - 使用开始菜单和资源管理器就像2000年一样。 [![Open-Source Software][OSS Icon]](https://github.com/passionate-coder/Classic-Start) ![Freeware][Freeware Icon]
 - [Clover](http://en.ejie.me/) - 将多选项卡功能添加到Windows资源管理器。![Freeware][Freeware Icon]
+- [DesktopCat](https://desktopcat.com) - 一只住在 Windows 桌面上的手绘猫咪，会对键盘和鼠标作出反应。 ![Freeware][Freeware Icon]
 - [EarTrumpet](https://github.com/File-New-Project/EarTrumpet) - 从系统托盘按应用程序控制音量。[![Open-Source Software][OSS Icon]](https://github.com/File-New-Project/EarTrumpet) ![Freeware][Freeware Icon]
 - [Klakk](https://tryklakk.com/zh/windows/?utm_source=awesome-windows&utm_medium=referral&utm_campaign=windows-discovery&utm_content=customization-zh) - 在 Windows 应用中播放打字音效，提供 14 个音效包和[网页试听](https://tryklakk.com/zh/?utm_source=awesome-windows&utm_medium=referral&utm_campaign=windows-discovery&utm_content=preview-zh#demo)。免费试用 3 天，之后一次性购买。
 - [QTTabBar](http://qttabbar.wikidot.com/) - 通过选项卡和其他文件夹视图扩展资源管理器。 ![Freeware][Freeware Icon]
@@ -240,6 +241,7 @@
 - [Duplicati](https://www.duplicati.com/) - 免费的备份应用，将加密备份存储到线上服务器，可用于Windows，macOS和Linux。[![Open-Source Software][OSS Icon]](https://github.com/duplicati/duplicati) ![Freeware][Freeware Icon]
 
 ### 生产力工具
+- [Alpha File Manager](https://www.aiec.fun/alpha-file-manager/) - 现代文件管理器，带常驻目录树、目录递归比较与同步、SFTP/FTP/FTPS 远程服务器，以及给 AI 助手用的 MCP 服务。 [![Open-Source Software][OSS Icon]](https://github.com/kizemo/alpha-file-manager) ![Freeware][Freeware Icon]
 - [AutoHotkey](https://autohotkey.com/) - Windows平台的终极自动化脚本语言。 [![Open-Source Software][OSS Icon]](https://autohotkey.com/) ![Freeware][Freeware Icon]
 - [Chocolatey](https://chocolatey.org/) - Windows的包管理器。
 - [Cold Turkey](https://getcoldturkey.com) - 屏蔽能分散你注意力的网站。（屏蔽期间你甚至无法卸载它。）
@@ -253,6 +255,7 @@
 - [Keypirinha](http://keypirinha.com/) - 一个提供给Windows键盘党的快速启动器。你可以把它当成 *Launchy* 的替代品和 *Alfred* 的表兄弟。![Freeware][Freeware Icon]
 - [Launchy](http://www.launchy.net/) - 开源快捷键启动器。 [![Open-Source Software][OSS Icon]](https://github.com/OpenNingia/Launchy) ![Freeware][Freeware Icon]
 - [Listary](http://www.listary.com/) - 让你的文件不离指尖。 独特的搜索实用程序。
+- [LUCI](https://luci.memories.ai) - 面向普通 Windows 10/11 电脑（无需 Copilot+ NPU）的本地优先桌面屏幕记忆与无机器人会议纪要应用，原生支持 Foundry Local、Ollama 和 LM Studio，并向主流 AI Agent 开放记忆接口。
 - [MultiCommander](http://multicommander.com/) - 为专业用户提供的文件管理器。 ![Freeware][Freeware Icon]
 - [Ninite](https://ninite.com/) - 最简单，最快速的更新或安装软件的方式。 ![Freeware][Freeware Icon]
 - [One Commander](http://onecommander.com/) - 多面板的文件管理器。 ![Freeware][Freeware Icon]
