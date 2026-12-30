@@ -170,6 +170,7 @@
 - [Process Explorer](https://technet.microsoft.com/en-us/sysinternals/processexplorer.aspx) - A powerful task manager. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Process Hacker](http://processhacker.sourceforge.net/) - Excellent full blown task manager.
 - [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon)- A sysinternal tool shows real-time file system, Registry, network and process/thread activity. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - Command-line tool that compares .NET and SQL Server rounding in CSV files and checks SHA-256 file manifests offline. [![Open-Source Software][oss icon]](https://github.com/Quorum-Proof/quorumproof-verify) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [RazorSQL](http://www.razorsql.com/) - A GUI for managing SQLite databases which requires major work.
 - [Redis Desktop Manager](http://redisdesktop.com/) Cross-platform open source Redis DB management tool.
 - [Robo 3T](https://robomongo.org/) - A lightweight GUI for MongoDB enthusiasts.
