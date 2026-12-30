@@ -597,4 +597,3 @@ Contributions are most welcome, please adhere to the [contribution guidelines](C
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
 
-[ZYZHeartbeat](https://github.com/youzhi1701/ZYZHeartbeat) - Free native Windows taskbar monitor for CPU, memory, GPU, network and disk activity, with alerts and CSV logs. ![Freeware][freeware icon] ![Freeware][freeware icon
