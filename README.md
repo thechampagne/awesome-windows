@@ -310,6 +310,7 @@
 
 ### Backup
 
+- [Android to Windows Backup](https://github.com/nas007-lab/android-to-windows-backup) - Local USB backup of Android photos, videos and documents, with incremental file transfer and SHA-256 verification. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Arq](https://www.arqbackup.com/) - Backs up your files to your own cloud account (Amazon Cloud Drive, AWS, Dropbox, Google Drive, Google Cloud Storage, OneDrive, and SFTP).
 - [Backup Labs](https://protagonistlabs.app/backuplabs/) - Incremental backups to an external drive, USB stick or NAS, with every earlier version restorable. [![Open-Source Software][oss icon]](https://github.com/limburatorul/backup-labs) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Bvckup 2](https://bvckup2.com/) - Light, versatile data replication software.
