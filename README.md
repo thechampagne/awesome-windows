@@ -199,6 +199,7 @@
 
 - [FreeOffice](http://www.freeoffice.com/en/) - FreeOffice is a complete office suite with a word processor, a spreadsheet application and a presentation program – all compatible with their counterparts in Microsoft Office. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Instafill.ai](https://instafill.ai) - AI-powered PDF form filler. Auto-completes any PDF form by extracting fields and filling from saved profiles, uploaded files, or supplied data.
+- [LeanDoc](https://abooodbah.github.io/leandoc/) - Read-only Word (.docx) viewer that never runs macros or fetches remote content. [![Open-Source Software][oss icon]](https://github.com/abooodbah/leandoc) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [LibreOffice](https://www.libreoffice.org/) - Open source office suite. [![Open-Source Software][oss icon]](https://www.libreoffice.org/about-us/source-code/) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [MarkView](https://markview.io) - Free Markdown reader with Mermaid diagrams and LaTeX equations. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Microsoft Office](http://www.office.com) - Microsoft's own productivity suite.
