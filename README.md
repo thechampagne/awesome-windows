@@ -214,6 +214,7 @@
 - [Bookviser](http://apps.microsoft.com/windows/en-us/app/bookviser-reader/42d4527a-b1fe-479b-ad04-150303dc056f) - Awesome application for Windows 8 devices to read eBooks in a simple way. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Calibre](http://calibre-ebook.com/) - Powerful software for e-book management and conversion. [![Open-Source Software][oss icon]](http://calibre-ebook.com/get-involved) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [kobo](https://www.kobo.com/desktop) - Incredibly ugly but powerful software for ebook management and conversion. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [LeanBook](https://abooodbah.github.io/leanbook/) - Read-only EPUB reader with no library and no account. [![Open-Source Software][oss icon]](https://github.com/abooodbah/leanbook) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 
 ### Email
 
