@@ -52,6 +52,7 @@
 
 - [AIMP](http://www.aimp.ru/) - 32 bit audio processing and multi-format playback. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Audacity](http://audacityteam.org/) - Free, open source, cross-platform software for recording and editing sounds. [![Open-Source Software][oss icon]](https://github.com/audacity/audacity) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows desktop app that extracts 192 kbps MP3 audio from videos, with a batch queue and an optional trim-before-extract editor. [![Open-Source Software][oss icon]](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [AudioNodes](https://audionodes.com/) - Modular audio production suite with multi-track audio mixing, audio effects, parameter automation, MIDI editing, synthesis, cloud production, and more. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [BluetoothHandsFreeToggle](https://github.com/Avazbek22/BluetoothHandsFreeToggle) - Fixes low-quality Bluetooth headset audio on Windows when games or voice apps leave the device stuck in Hands-Free mode, with safe reset, disable, and restore options. [![Open-Source Software][oss icon]](https://github.com/Avazbek22/BluetoothHandsFreeToggle) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [CDex](http://www.cdex.fr/) - CD Ripper (French site, English program). ![Freeware][freeware icon] ![Freeware][freeware icon light]
