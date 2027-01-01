@@ -170,7 +170,7 @@
 - [Process Explorer](https://technet.microsoft.com/en-us/sysinternals/processexplorer.aspx) - A powerful task manager. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Process Hacker](http://processhacker.sourceforge.net/) - Excellent full blown task manager.
 - [Process Monitor](https://docs.microsoft.com/en-us/sysinternals/downloads/procmon)- A sysinternal tool shows real-time file system, Registry, network and process/thread activity. ![Freeware][freeware icon] ![Freeware][freeware icon light]
-- [Project AGY](https://github.com/Jaraxit/project-agy) - Actively developed modular companion for Google Antigravity CLI with offline speech recognition, visual desktop automation via MCP, and Android phone integration. [![Open-Source Software][oss icon]](https://github.com/Jaraxit/project-agy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Project AGY](https://github.com/Jaraxit/project-agy) - Actively developed modular extension connecting Google Antigravity CLI (`agy.exe`) to Windows and Android through offline speech recognition, visual desktop automation via MCP, and phone integration. [![Open-Source Software][oss icon]](https://github.com/Jaraxit/project-agy) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [RazorSQL](http://www.razorsql.com/) - A GUI for managing SQLite databases which requires major work.
 - [Redis Desktop Manager](http://redisdesktop.com/) Cross-platform open source Redis DB management tool.
 - [Robo 3T](https://robomongo.org/) - A lightweight GUI for MongoDB enthusiasts.
