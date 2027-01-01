@@ -481,6 +481,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Sysinternals Suite](https://technet.microsoft.com/en-us/sysinternals/bb842062) - Tool suite by Mark Russinovich that provides access to Windows internals for troubleshooting: processes, physical ports, disk activity etc.
 - [Unlocker](http://www.softpedia.com/get/System/System-Miscellaneous/Unlocker.shtml) - Unlock files Windows won't let you delete
 - [UpWatchr](https://upwatchr.io) - Local-first uptime monitor for websites and services. Native, no cloud and no account. ![Freeware][freeware icon] ![Freeware][freeware icon light]
+- [Volt](https://tort1k558.github.io/volt/) - Finds out why a PC stutters, overheats or crashes: game recordings, blue screens, sensors, stability tests, disk space and recovery of deleted files. [![Open-Source Software][oss icon]](https://github.com/Tort1k558/volt) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Waltr](http://softorino.com/waltr/) - Transfer any movie or music file to your iPhone w/o iTunes.
 - [WinDirStat](https://windirstat.info/) - It is a disk usage statistics viewer and cleanup too.
 - [WindowsWidgets](https://github.com/emretulek/WindowsWidgets) - Application for adding and managing customizable desktop widgets for Windows 10 and 11. [![Open-Source Software][oss icon]](https://github.com/emretulek/WindowsWidgets) ![Freeware][freeware icon] ![Freeware][freeware icon light]
