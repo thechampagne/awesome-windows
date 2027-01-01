@@ -121,6 +121,7 @@
 
 ### Data Recovery
 
+- [Card Lifeboat](https://cardlifeboat.com/) - Recover deleted photos from a memory card image file, with previews before you save.
 - [Data Rescue](https://www.prosofteng.com/datarescuepc3/) - Comprehensive and professional Hard drive recovery software that can recover your photos, videos, documents.
 - [Ontrach EasyRecovery](http://www.krollontrack.com/data-recovery/recovery-software/) - Has filtering tools to help sort the large amount of data the software can recover.
 - [PartitionGuru ｜ Eassos Recovery](http://www.eassos.com/) - Data recovery with partition recovery. ![Freeware][freeware icon] ![Freeware][freeware icon light]
