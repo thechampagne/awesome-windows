@@ -433,6 +433,7 @@ every 20 minutes, look at something 20 feet (~6 meters) away for at least 20 sec
 - [Fraps](http://www.fraps.com/)- Video game capture screen recorder that can be used with all games using DirectX or OpenGL technology.
 - [FreeFileSync](http://www.freefilesync.org/) - An easy backup solution for files and folders, It supports mirroring/two way sync/update between source and destination.
 - [fselect](https://github.com/jhspetersson/fselect) - Command-line tool to search files with SQL-like queries.
+- [Gamepadly Desktop](https://gamepadly.com/desktop) - Connect Nintendo Switch 1/2 Pro and Joy-Con 2 controllers to Windows over Bluetooth or USB-C with virtual Switch Pro / Xbox 360 output, motion, HD Rumble, and Joy-Con 2 optical mouse support. [![Open-Source Software][oss icon]](https://github.com/gamepadly/gamepadly-desktop) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Glary Utilities](http://www.glarysoft.com/) - Provides many more advanced features which are non existent in ccleaner.
 - [GPU-Z](http://www.techpowerup.com/gpuz/) - A free all-in-one GPU monitoring tool. ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Greenshot](https://github.com/greenshot/greenshot) - Take and crop screenshots directly on the screen. [![Open-Source Software][oss icon]](https://github.com/greenshot/greenshot)
