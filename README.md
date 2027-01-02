@@ -132,6 +132,7 @@
 ### Developer Tools
 
 - [1bench](https://1bench.dev) - Desktop client for Postgres, Redis, ClickHouse, MongoDB and about two dozen other databases.
+- [Automater Desktop](https://automater.ai/desktop/) - Desktop workspace for coding agents such as Claude Code and Codex, with AI chat, a searchable session library, terminals, a browser, notes and a task board. Closed source, free version available.
 - [Cacher](https://www.cacher.io/) - Cloud-based, team-enabled code snippet manager with Gist sync, VSCode/Atom/Sublime packages and full-featured web client.
 - [ChatCrystal](https://zengliangyi.github.io/ChatCrystal/) - Local-first Windows desktop app that turns AI coding conversations into searchable knowledge notes. [![Open-Source Software][oss icon]](https://github.com/ZengLiangYi/ChatCrystal) ![Freeware][freeware icon] ![Freeware][freeware icon light]
 - [Claude Account Switcher](https://github.com/SnlperStripes/claude-account-switcher) - Tray app that switches the Claude desktop app between accounts without an email code, carries Claude Code chats and projects across, and shows the 5-hour and weekly usage of every account. [![Open-Source Software][oss icon]](https://github.com/SnlperStripes/claude-account-switcher) ![Freeware][freeware icon] ![Freeware][freeware icon light]
